@@ -1,0 +1,15 @@
+vector database, embeddings, question answering.
+[7] S. B. Vinay, “Natural Language Processing for Legal
+Documentation in Indian Languages,” 2024.
+Dataset: Indian multilingual legal texts.
+Methodology: NLP, IndicBERT, machine translation,
+legal summarization.
+[8] R. C. Kore, P. Ray, P. Lade, and A. Nerurkar, “Legal
+Document Summarization Using NLP and ML
+Techniques,” 2022.
+Dataset: Australian Federal Court legal cases (~4000
+cases).
+Methodology: NLP, TextRank, PageRank, word
+embeddings, cosine similarity.
+7
+Legal Document Summarizer for Karnataka Region

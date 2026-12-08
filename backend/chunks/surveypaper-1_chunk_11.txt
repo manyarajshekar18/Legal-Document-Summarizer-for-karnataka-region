@@ -1,0 +1,30 @@
+risks in generated summaries, dependency on OCR accuracy,
+and difficulty adapting to evolving Indian legal frameworks.
+2.AI-Powered Legal Documentation Assistant (2024) The
+AI-Powered Legal Documentation Assistant focused on
+automating legal drafting and document processing
+using AI Chatbots, Natural Language Processing (NLP),
+and semantic analysis techniques. The system was trained
+using legal templates, contracts, banking records, and
+trademark-related
+documents.
+The
+proposed
+model
+improved legal documentation speed and provided
+personalized legal assistance to users. Although the
+system enhanced automation efficiency, it had limited
+legal domain coverage and still required expert legal
+validation for ensuring correctness and reliability.
+3.AI-Based
+Legal
+Assistance
+and
+Document
+Simplification System (Section Wise) (2025)
+This research introduced a Legal-BERT and NLP-based
+chatbot system for simplifying Indian legal sections such
+as IPC, CrPC, FIR formats, and legal FAQs. The model
+used TF-IDF and semantic matching techniques for legal
+question answering and recommendation generation. The
+proposed system achieved nearly 88% chatbot accuracy

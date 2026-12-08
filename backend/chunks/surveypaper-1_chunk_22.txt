@@ -1,0 +1,43 @@
+Universal Sign Language Translator Application is designed
+to
+provide
+an
+efficient,
+real-time,
+and
+user-friendly
+communication platform for individuals with hearing and
+speech
+impairments.
+This
+system
+aims
+to
+enhance
+accessibility
+and
+inclusivity
+by
+enabling
+seamless
+bidirectional translation between sign language and text or
+speech.
+Future improvements may focus on expanding dataset
+diversity, optimizing models for mobile and embedded device
+deployment, and integrating advanced AI techniques to
+improve translation accuracy, contextual understanding, and
+real-time performance. Such developments are expected to
+contribute significantly toward the creation of more inclusive
+and universally accessible communication systems.
+REFERENCES
+[1] M. Bhatgare, P. Sonawane, and A. Tote, “AI-Based Legal
+Document Simplification, Risk-Awareness System for India,”
+2024.
+Dataset: Indian legal documents, contracts, OCR-based
+scanned PDFs.
+Methodology: Generative AI, Retrieval-Augmented
+Generation (RAG), OCR, clause classification, multi-agent
+AI.
+[2] P. V. Imogen, J. Sreedhi, and V. Nivedha, “AI-Powered
+Legal Documentation Assistant,” 2024.
+Dataset: Legal templates, contracts, banking and trademark

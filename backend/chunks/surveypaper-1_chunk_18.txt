@@ -1,0 +1,33 @@
+deployment and low-resource implementation difficult. Legal
+language complexity, translation ambiguity, and maintaining
+legal correctness continue to affect summarization quality.
+In addition, most systems are designed for specific legal
+domains and lack universal multilingual support across
+different regional legal frameworks. Therefore, future research
+should focus on lightweight AI models, multilingual legal
+datasets, improved legal accuracy, secure cloud-based
+deployment, and user-friendly applications to achieve
+efficient,
+accessible,
+and
+scalable
+legal
+document
+summarization systems for the Karnataka region.
+IV. RESEARCH GAP
+Despite continuous advancements in the field of bidirectional
+sign language translation systems, several critical research
+gaps remain unresolved. Existing literature indicates that most
+developed systems are limited to specific sign languages such
+as American Sign Language (ASL) or Indian Sign Language
+(ISL), thereby restricting their applicability in universal or
+cross-linguistic communication environments.
+5
+Legal Document Summarizer for Karnataka Region
+There is currently no fully standardized framework
+capable
+of
+supporting
+multilingual
+sign
+language

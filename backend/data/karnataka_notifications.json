@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Karnataka GST Notifications / Circulars",
+    "department": "Karnataka Commercial Taxes Department",
+    "date": "2026-07-16",
+    "description": "Official notification index containing Karnataka and central GST notifications/circulars.",
+    "source_url": "https://gst.karnataka.gov.in/OtherNotifications.aspx",
+    "source_type": "official"
+  },
+  {
+    "title": "Karnataka GST Tax Rate Notifications",
+    "department": "Karnataka Commercial Taxes Department",
+    "date": "2026-05-29",
+    "description": "Official page for Karnataka GST tax-rate notifications and related central notifications.",
+    "source_url": "https://gst.karnataka.gov.in/KStateTaxRate.aspx",
+    "source_type": "official"
+  },
+  {
+    "title": "Karnataka GST Acts and Rules / Notifications",
+    "department": "Karnataka Commercial Taxes Department",
+    "date": "2026-04-21",
+    "description": "Official Karnataka GST law and notification index.",
+    "source_url": "https://gst.karnataka.gov.in/KStateTax.aspx",
+    "source_type": "official"
+  }
+]

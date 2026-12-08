@@ -1,0 +1,89 @@
+Extraction,
+Machine
+Learning
+Open-source
+legal NLP toolkit,
+structured legal
+data extraction
+Mainly English-
+focused,
+requires
+technical
+expertise
+Legal Document
+Analysis and
+Question
+Answering using
+RAG Framework
+RAG, Vector
+Database, NLP
+Embeddings,
+Question
+Answering
+Generated
+context-aware
+legal answers,
+reduced
+hallucinations,
+improved
+retrieval
+Computationally
+expensive,
+requires large
+legal datasets
+Natural Language
+Processing for
+Legal
+Documentation in
+Indian Languages
+NLP,
+IndicBERT,
+Machine
+Translation,
+Legal
+Summarization
+Improved
+multilingual legal
+accessibility,
+enhanced legal
+understanding
+Translation
+ambiguity,
+regional
+language
+complexity
+Legal Document
+Summarization
+Using NLP and
+ML Techniques
+NLP, TextRank,
+PageRank,
+Word
+Embedding,
+Cosine
+Similarity
+Generated
+extractive
+summaries using
+ranking
+algorithms and
+semantic
+similarity
+Supports only
+extractive
+summarization,
+abstractive
+summarization
+not
+implemented
+3
+Legal Document Summarizer for Karnataka Region
+The
+literature
+survey
+highlights
+the
+progressive
+development of Legal Document Summarization systems
+from traditional Natural Language Processing (NLP)
+approaches to advanced Artificial Intelligence (AI) and

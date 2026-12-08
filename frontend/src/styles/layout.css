@@ -1,0 +1,19 @@
+.dashboard-layout{
+  display:flex;
+  min-height:100vh;
+  background:var(--background);
+}
+
+.dashboard-main{
+  margin-left:270px;
+  width:calc(100% - 270px);
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+}
+
+.dashboard-content{
+  flex:1;
+  padding:30px;
+  background:var(--background);
+}

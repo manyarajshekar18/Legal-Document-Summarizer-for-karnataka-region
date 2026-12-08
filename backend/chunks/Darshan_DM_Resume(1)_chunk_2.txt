@@ -1,0 +1,29 @@
+Rajarajeswari College of Engineering, Bangalore — CGPA: 8.8
+Bachelor of Computer Applications (BCA)
+2021 – 2024
+Nrupathunga University, Bangalore — CGPA: 8.77
+PROJECTS
+Air Quality & Health Monitoring System
+●
+Developed a full-stack web application to monitor and analyze air quality and respiratory health data.
+●
+Conducted exploratory data analysis (EDA) to study Air Quality Index (AQI) trends and their relationship with respiratory
+health outcomes.
+●
+Implemented secure user registration and login using Flask authentication.
+●
+Imported and stored air quality data from CSV files using SQLAlchemy and SQLite.
+●
+Built responsive web pages using HTML, CSS, Bootstrap, and JavaScript to display air quality information and health
+insights.
+Urban Home Analytics – A Data Driven Analysis and Forecasting System
+●
+Applied feature engineering techniques to improve predictive model performance.
+●
+Visualized urban housing trends based on pricing and location-based clustering.
+INTERNSHIP EXPERIENCE
+Generative AI Intern, Pylabsedu Technology
+Feb 2026 – June 2026
+●
+Learned the fundamentals of Large Language Model (LLM) architecture and Generative AI workflows.
+●

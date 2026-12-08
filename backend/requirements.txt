@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-multipart
+email-validator
+python-jose[cryptography]
+passlib[bcrypt]
+PyMuPDF
+pytesseract
+Pillow
+sentence-transformers
+chromadb
+scikit-learn
+google-genai
+python-dotenv
+requests

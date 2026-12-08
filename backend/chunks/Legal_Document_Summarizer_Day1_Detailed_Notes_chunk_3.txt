@@ -1,0 +1,19 @@
+we divided the document into chunks of manageable size. Later, only the relevant chunks will be
+searched instead of the entire document, making the system faster and more accurate.
+8. Save Chunks
+Every chunk is saved separately so we can inspect the chunking process and verify that important
+legal clauses are not broken incorrectly.
+9. Embeddings
+We installed the SentenceTransformer model 'all-MiniLM-L6-v2'. Each text chunk was converted
+into a 384-dimensional numerical vector called an embedding. These vectors represent the
+semantic meaning of the text instead of exact keywords.
+10. ChromaDB
+We created a persistent ChromaDB vector database and stored every chunk together with its
+embedding. This becomes the project's searchable knowledge base. When a user asks a question,
+we will search these vectors instead of reading the complete document.
+11. Testing
+We tested every stage successfully. The application extracted text, generated embeddings and
+finally stored three chunks in ChromaDB. This confirmed that the complete ingestion pipeline is
+functioning correctly.
+Overall Architecture
+PDF Upload → Text Extraction → Text Cleaning → Save Text → Chunking → Save Chunks →

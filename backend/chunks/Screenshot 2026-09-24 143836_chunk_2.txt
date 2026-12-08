@@ -1,0 +1,1 @@
+Provide an admin panel for managing products nd orders. Ensure the website is optimized for desktop, tablet, and mobile devices « Build the application ‘using a scalable Nexts architecture 3. Customer Website Features 3.1 Home Page ‘The homepage will inchde: ‘=| Header and navigation ‘= Brandlogo section

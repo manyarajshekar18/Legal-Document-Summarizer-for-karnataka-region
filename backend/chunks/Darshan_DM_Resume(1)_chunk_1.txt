@@ -1,0 +1,21 @@
+DARSHAN D M
+Bangalore, Karnataka | 7975246348 | darshandm798@gmail.com | LinkedIn
+PROFESSIONAL SUMMARY
+Motivated Python Developer with strong foundations in Python, SQL, React, Machine Learning, and Data Analysis. MCA
+graduate with strong communication skills, a customer-focused mindset, and a quick learner's approach to new tools and
+technologies.
+TECHNICAL SKILLS
+Programming Languages: Python, SQL
+Libraries/Frameworks: Pandas, NumPy, Scikit-Learn, Matplotlib, Seaborn, Flask
+Frontend Technologies: React, HTML5, CSS3, JavaScript
+Database Technologies: SQL
+Tools & Platforms: GitHub, VS Code, Jupyter Notebook
+Core Concepts: OOP, DBMS, Data Analysis, Machine Learning, Data Visualization
+ADDITIONAL SKILLS
+Professional Communication, Written Communication, Verbal Communication, Customer Interaction, Email
+Communication, Documentation, MS Excel, Microsoft Office, Google Workspace, Attention to Detail, Problem Solving, Time
+Management, Team Collaboration, Organizational Skills, Data Entry, Reporting, Customer-Focused Approach, Quick
+Learner, Adaptability, Multitasking, Analytical Thinking, Basic Understanding of CRM Concepts
+EDUCATION
+Master of Computer Applications (MCA)
+2024 – 2026

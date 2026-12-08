@@ -1,0 +1,35 @@
+approach enhanced legal understanding and multilingual
+support, especially for Indian users. However, the model faced
+challenges related to translation ambiguity and complexity in
+processing regional legal language structures.
+8.Legal Document Summarization Using NLP and ML
+Techniques (2022)
+This research proposed a legal summarization system using
+NLP, TextRank, PageRank, word embeddings, and cosine
+similarity techniques. The system was trained on Australian
+4
+Legal Document Summarizer for Karnataka Region
+Federal Court legal cases and generated extractive
+summaries based on semantic sentence ranking methods.
+The
+proposed
+model
+improved
+automated
+legal
+summarization and document understanding.
+However,
+the
+system
+supported
+only
+extractive
+summarization and lacked abstractive summarization
+capabilities for generating human-like summaries.
+Overall Analysis
+The literature survey demonstrates that legal document
+summarization systems have evolved from traditional
+extractive NLP approaches to advanced Transformer-
+based and AI-driven architectures. Early systems mainly
+focused on keyword extraction and statistical methods,
+while recent models use BERT, Legal-BERT, RAG, OCR,

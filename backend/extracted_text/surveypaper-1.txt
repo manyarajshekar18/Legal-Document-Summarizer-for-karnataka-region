@@ -1,0 +1,991 @@
+Legal Document Summarizer For Karnataka Region 
+ 
+ 
+ 
+Manya R 
+Department of Information Science 
+and Engineering 
+Sri Krishna Institute of Technology 
+Bangalore, India 
+manyar.ise@skit.org.in 
+Shobha G N 
+Department of Information Science 
+and Engineering 
+Sri Krishna Institute of Technology 
+Bangalore, India 
+shobhagn.ise@skit.org.in 
+Srujan C M 
+Department of Information Science 
+and Engineering 
+Sri Krishna Institute of Technology 
+Bangalore, India 
+srujancm.ise@skit.org.in 
+ 
+ 
+ 
+ 
+Sachin S 
+Department of Information Science 
+and Engineering 
+Sri Krishna Institute of Technology 
+Bangalore, India 
+sachins.ise@skit.org.in 
+Mrs.YuvaShri C 
+Department of Information Science 
+and Engineering 
+Sri Krishna Institute of Technology 
+Bangalore, India 
+yuvashri.ise@skit.org.in 
+ 
+ 
+ 
+Abstract: - Legal documents such as government acts, court 
+judgments, land records, agreements, and policy notifications 
+are often lengthy and difficult for common citizens to 
+understand. In the Karnataka region, language diversity and the 
+complexity of legal terminology create additional challenges in 
+accessing legal information. To address this issue, recent 
+advancements in Artificial Intelligence (AI), Natural Language 
+Processing (NLP), and Machine Learning (ML) have enabled the 
+development of Legal Document Summarizer applications that 
+can automatically generate concise and meaningful summaries 
+of legal texts in regional languages like Kannada and English. 
+This review paper presents a study of various research works 
+related to AI-based legal document summarization systems 
+designed for regional and multilingual environments. Different 
+techniques such as Extractive Summarization, Abstractive 
+Summarization, 
+Transformer-based 
+models, 
+Bidirectional 
+Encoder Representations from Transformers (BERT), Long 
+Short-Term Memory (LSTM), and TextRank algorithms are 
+analyzed and compared. Earlier systems mainly focused on 
+simple keyword extraction and sentence ranking methods, 
+whereas recent approaches use deep learning and attention-
+based architectures to generate context-aware summaries with 
+higher accuracy and readability. The paper also discusses the 
+integration of Optical Character Recognition (OCR) for 
+digitizing scanned legal documents, speech-to-text support for 
+accessibility, and multilingual translation features for Kannada-
+speaking users in Karnataka. Existing systems still face 
+limitations such as lack of domain-specific datasets, difficulty in 
+understanding 
+complex 
+legal 
+language, 
+computational 
+complexity, and challenges in maintaining legal accuracy during 
+summarization. However, modern AI models significantly 
+improve processing speed, document understanding, and user 
+accessibility across mobile and web platforms. 
+This review highlights how AI-powered legal document 
+summarizer 
+applications 
+can 
+support 
+lawyers, 
+students, 
+government officials, and common citizens by simplifying legal 
+information and improving access to justice in the Karnataka 
+region. The proposed systems contribute toward smart 
+governance, digital legal assistance, and inclusive e-governance 
+solutions. 
+Keywords: 
+Artificial 
+Intelligence, 
+Legal 
+Document 
+Summarization, 
+Natural 
+Language 
+Processing, 
+BERT, 
+Transformer Models, OCR, Kannada Language Processing, 
+Machine Learning, E-Governance, Deep Learning. 
+Keywords —Falldetection, elderly safetysystem,accelerometer 
+sensor, ADXL345, ESP32, Telegram Bot API, emergency alert 
+system, IoT device, false detection prevention, assistive technology. 
+ 
+ 
+I. 
+INTRODUCTION 
+Legal documents are an important part of governance, 
+business, and judicial systems. Documents such as court 
+judgments, 
+land 
+records, 
+government 
+policies, 
+legal 
+agreements, and contracts contain critical information that 
+affects citizens, lawyers, businesses, and government officials. 
+However, these documents are often lengthy, complex, and 
+written using technical legal terminology that is difficult for 
+common people to understand. In the Karnataka region, the 
+challenge becomes more significant due to multilingual usage, 
+especially Kannada and English, which creates accessibility 
+issues for citizens with limited legal knowledge. As a result, 
+understanding legal procedures and extracting important 
+information from documents becomes time-consuming and 
+difficult. 
+To address these challenges, researchers and developers have 
+introduced 
+AI-based 
+Legal 
+Document 
+Summarizer 
+applications using Artificial Intelligence (AI), Natural 
+Language Processing (NLP), and Machine Learning (ML) 
+techniques. These systems are designed to automatically 
+analyze legal documents and generate concise summaries that 
+highlight important information such as case details, 
+judgments, clauses, deadlines, and legal obligations. Such 
+applications can help lawyers, students, government officers, 
+and the general public quickly understand legal content 
+without reading entire documents manually. 
+Earlier legal summarization systems mainly used traditional 
+text-processing and extractive summarization methods such as 
+keyword extraction, sentence scoring, and rule-based 
+techniques. These approaches selected important sentences 
+from the original document but often failed to maintain 
+contextual 
+meaning 
+and 
+readability. 
+With 
+recent 
+advancements in Deep Learning and NLP, modern systems 
+now use advanced models such as Long Short-Term Memory 
+Mrs . Ragini Krishna 
+HOD, Department Of Information 
+Science and Engineering 
+Sri Krishna Institute of Technology, 
+Banglore,India 
+raginikrishnaise@skit.orgin 
+2 
+Legal Document Summarizer for Karnataka Region 
+ 
+ 
+(LSTM), Bidirectional Encoder Representations from 
+Transformers (BERT), Transformer architectures, and 
+TextRank algorithms to generate more accurate and 
+context-aware summaries. Transformer-based models can 
+better 
+understand semantic relationships within legal texts and 
+produce meaningful summaries while preserving legal 
+intent. 
+In addition, technologies such as Optical Character 
+Recognition (OCR) are integrated to extract text from 
+scanned legal files and handwritten records. Multilingual 
+NLP models also enable translation and summarization of 
+legal documents in Kannada and English, improving 
+accessibility for Karnataka citizens. Cloud computing and 
+mobile application support further allow users to access 
+summarized legal information anytime and anywhere. 
+. Moreover, ensuring privacy, security, and authenticity of 
+legal documents remains a critical concern. This review 
+paper presents a comparative analysis of various AI-based 
+legal 
+document 
+summarization 
+techniques 
+and 
+applications, focusing on their methodologies, advantages, 
+limitations, and future research opportunities for the 
+Karnataka region. 
+ 
+II. LITERATURE REVIEW 
+Various researchers have proposed different techniques 
+for Legal Document Summarization using Artificial 
+Intelligence (AI), Natural Language Processing (NLP), 
+Machine Learning (ML), and Deep Learning approaches. 
+Early 
+systems 
+mainly 
+focused 
+on 
+extractive 
+summarization 
+methods 
+using 
+keyword 
+extraction, 
+frequency analysis, and rule-based techniques, whereas 
+recent systems utilize advanced models such as Long 
+Short-Term Memory (LSTM), Bidirectional Encoder 
+Representations from Transformers (BERT), Transformer 
+architectures, 
+TextRank, 
+and 
+Optical 
+Character 
+Recognition (OCR) for accurate and context-aware 
+summarization. 
+Modern 
+applications 
+also 
+support 
+multilingual 
+legal 
+document 
+processing, 
+including 
+Kannada and English, to improve accessibility in the 
+Karnataka region. The following table summarizes the 
+methodologies, datasets, results, and limitations of 
+existing research works. Here are the papers reviewed by 
+the team for the survey. 
+Early 
+systems 
+mainly 
+focused 
+on 
+extractive 
+summarization 
+methods 
+using 
+keyword 
+extraction, 
+frequency analysis, and rule-based techniques, whereas 
+recent systems utilize advanced models such as Long 
+Short-Term Memory (LSTM), Bidirectional Encoder 
+Representations from Transformers (BERT), Transformer 
+architectures, 
+TextRank, 
+and 
+Optical 
+Character 
+Recognition (OCR) for accurate and context-aware 
+summarization. 
+Modern 
+applications 
+also 
+support 
+multilingual 
+legal 
+document 
+processing, 
+including 
+Kannada and English, to improve accessibility in the 
+Karnataka region. 
+The following table summarizes the methodologies, datasets, 
+results, and limitations of existing research works. 
+Paper Referred 
+Metho 
+dology 
+Key Findings 
+Limitations 
+AI-Based Legal 
+Document 
+Simplification, 
+Generative AI, 
+RAG, OCR, 
+Clause 
+Classification, 
+Multi-agent AI 
+Simplified 
+legal clauses, 
+real-time 
+legal 
+clarification, 
+risk clause 
+detection 
+Hallucination 
+risk, 
+dependency on 
+OCR accuracy, 
+Indian legal 
+adaptation still 
+evolving 
+AI-Powered Legal 
+Documentation 
+Assistant 
+AI Chatbot, 
+NLP, Document 
+Automation, 
+Semantic 
+Analysis 
+Automated 
+Legal 
+drafting, 
+legal assistance, 
+faster processing 
+Limited legal 
+domain 
+coverage, 
+requires expert 
+validation 
+AI-Based Legal 
+Assistance and 
+Document 
+Simplification 
+System (Section 
+Wise) 
+Legal-BERT, 
+NLP Chatbot, 
+TF-IDF, 
+Semantic 
+Matching 
+Achieved 88% 
+chatbot accuracy, 
+IPC/CrPC 
+recomm 
+endation system, 
+legal 
+simplification 
+Focused mainly 
+on Indian 
+criminal law, 
+limited 
+multilingual 
+support 
+Automated Legal 
+Information 
+Retrieval and 
+Summarization 
+BART Model, 
+NLP ROUGE 
+Evaluation 
+Improved 
+legal 
+summarization, 
+automated legal 
+entity extraction 
+Works mainly 
+for US legal 
+systems, large 
+model 
+dependency 
+LexNLP: Natural 
+Language 
+Processing and 
+Information 
+Extraction for 
+Legal Texts 
+LexNLP 
+Package, NER, 
+Information 
+Extraction, 
+Machine 
+Learning 
+Open-source 
+legal NLP toolkit, 
+structured legal 
+data extraction 
+Mainly English-
+focused, 
+requires 
+technical 
+expertise 
+Legal Document 
+Analysis and 
+Question 
+Answering using 
+RAG Framework 
+RAG, Vector 
+Database, NLP 
+Embeddings, 
+Question 
+Answering 
+Generated 
+context-aware 
+legal answers, 
+reduced 
+hallucinations, 
+improved 
+retrieval 
+Computationally 
+expensive, 
+requires large 
+legal datasets 
+Natural Language 
+Processing for 
+Legal 
+Documentation in 
+Indian Languages 
+NLP, 
+IndicBERT, 
+Machine 
+Translation, 
+Legal 
+Summarization 
+Improved 
+multilingual legal 
+accessibility, 
+enhanced legal 
+understanding 
+Translation 
+ambiguity, 
+regional 
+language 
+complexity 
+Legal Document 
+Summarization 
+Using NLP and 
+ML Techniques 
+NLP, TextRank, 
+PageRank, 
+Word 
+Embedding, 
+Cosine 
+Similarity 
+Generated 
+extractive 
+summaries using 
+ranking 
+algorithms and 
+semantic 
+similarity 
+Supports only 
+extractive 
+summarization, 
+abstractive 
+summarization 
+not 
+implemented 
+3 
+Legal Document Summarizer for Karnataka Region 
+ 
+ 
+The 
+literature 
+survey 
+highlights 
+the 
+progressive 
+development of Legal Document Summarization systems 
+from traditional Natural Language Processing (NLP) 
+approaches to advanced Artificial Intelligence (AI) and 
+Transformer-based architectures. 
+ 
+Earlier 
+research 
+mainly 
+focused 
+on 
+extractive 
+summarization techniques using keyword extraction, rule-
+based processing, and statistical methods. However, recent 
+systems utilize deep learning models such as BERT, 
+Legal-BERT, 
+Transformer 
+architectures, 
+Retrieval-
+Augmented Generation (RAG), and OCR technologies to 
+generate context-aware and accurate legal summaries. 
+These advancements have significantly improved legal 
+document 
+understanding, 
+multilingual 
+support, 
+information retrieval, and accessibility for users in the 
+Karnataka region. 
+ 
+1.AI-Based Legal Document Simplification, Risk-Awareness 
+System for India (2024) 
+This research proposed an AI-powered legal document 
+simplification system designed for Indian legal documents 
+and contracts. The system used Generative AI, Retrieval-
+Augmented 
+Generation 
+(RAG), 
+Optical 
+Character 
+Recognition (OCR), and clause classification techniques to 
+simplify complex legal clauses and identify risky contract 
+sections. The proposed model helped users understand legal 
+content more easily and provided real-time legal clarification. 
+However, the system faced challenges such as hallucination 
+risks in generated summaries, dependency on OCR accuracy, 
+and difficulty adapting to evolving Indian legal frameworks. 
+ 
+2.AI-Powered Legal Documentation Assistant (2024) The 
+AI-Powered Legal Documentation Assistant focused on 
+automating legal drafting and document processing 
+using AI Chatbots, Natural Language Processing (NLP), 
+and semantic analysis techniques. The system was trained 
+using legal templates, contracts, banking records, and 
+trademark-related 
+documents. 
+The 
+proposed 
+model 
+improved legal documentation speed and provided 
+personalized legal assistance to users. Although the 
+system enhanced automation efficiency, it had limited 
+legal domain coverage and still required expert legal 
+validation for ensuring correctness and reliability. 
+ 
+3.AI-Based 
+Legal 
+Assistance 
+and 
+Document 
+Simplification System (Section Wise) (2025) 
+This research introduced a Legal-BERT and NLP-based 
+chatbot system for simplifying Indian legal sections such 
+as IPC, CrPC, FIR formats, and legal FAQs. The model 
+used TF-IDF and semantic matching techniques for legal 
+question answering and recommendation generation. The 
+proposed system achieved nearly 88% chatbot accuracy 
+and improved legal understanding for common users. 
+However, the system mainly focused on Indian criminal 
+law and lacked proper multilingual support for regional 
+languages such as Kannada. 
+4.Automated Legal Information Retrieval and Summarization 
+(2023) 
+This study developed a legal information retrieval and 
+summarization system using the BART Transformer model 
+and NLP summarization techniques. The system was trained 
+on US Supreme Court judgments and utilized information 
+extraction and ROUGE evaluation metrics to measure 
+summarization quality. The proposed model improved 
+automated legal summarization and legal entity extraction 
+performance. 
+ 
+However, the system was mainly suitable for US legal 
+systems and required large computational resources due to 
+dependency on complex Transformer models. 
+ 
+5.LexNLP: Natural Language Processing and Information 
+Extraction for Legal Texts (2021) 
+LexNLP introduced an open-source legal NLP toolkit for 
+processing legal and regulatory documents. The framework 
+used 
+Named 
+Entity 
+Recognition 
+(NER), 
+information 
+extraction, and machine learning techniques to extract 
+structured 
+legal 
+data 
+from 
+documents. 
+The 
+system 
+significantly improved legal text analysis and automated legal 
+data processing. However, the toolkit mainly supported 
+English legal documents and required technical expertise for 
+implementation and deployment. 
+ 
+6.Legal Document Analysis and Question Answering using 
+RAG Framework (2026) 
+This research proposed a Retrieval-Augmented Generation 
+(RAG) framework for legal document analysis and question 
+answering. The system combined vector databases, NLP 
+embeddings, and semantic retrieval methods to generate 
+context-aware legal answers from case laws, statutes, and 
+contracts. The proposed model reduced hallucinations and 
+improved retrieval accuracy in legal applications. However, 
+the system required high computational power and large legal 
+datasets for maintaining effective performance. 
+ 
+7.Natural Language Processing for Legal Documentation in 
+Indian Languages (2024) 
+This study focused on multilingual legal document processing 
+using NLP, IndicBERT, machine translation, and legal 
+summarization techniques. The system was trained on Indian 
+multilingual legal texts and aimed to improve legal 
+accessibility for regional language users. The proposed 
+approach enhanced legal understanding and multilingual 
+support, especially for Indian users. However, the model faced 
+challenges related to translation ambiguity and complexity in 
+processing regional legal language structures. 
+ 
+8.Legal Document Summarization Using NLP and ML 
+Techniques (2022) 
+This research proposed a legal summarization system using 
+NLP, TextRank, PageRank, word embeddings, and cosine 
+similarity techniques. The system was trained on Australian 
+4 
+Legal Document Summarizer for Karnataka Region 
+ 
+ 
+Federal Court legal cases and generated extractive 
+summaries based on semantic sentence ranking methods. 
+The 
+proposed 
+model 
+improved 
+automated 
+legal 
+summarization and document understanding. 
+However, 
+the 
+system 
+supported 
+only 
+extractive 
+summarization and lacked abstractive summarization 
+capabilities for generating human-like summaries. 
+ 
+Overall Analysis 
+ 
+The literature survey demonstrates that legal document 
+summarization systems have evolved from traditional 
+extractive NLP approaches to advanced Transformer-
+based and AI-driven architectures. Early systems mainly 
+focused on keyword extraction and statistical methods, 
+while recent models use BERT, Legal-BERT, RAG, OCR, 
+and multilingual NLP frameworks for accurate and 
+context-aware summarization. 
+ 
+Modern AI systems improve legal accessibility, automate 
+legal assistance, and support multilingual legal processing 
+for regional users. 
+ 
+However, challenges such as computational complexity, 
+multilingual 
+ambiguity, 
+domain-specific 
+dataset 
+limitations, 
+legal 
+accuracy, 
+and 
+real-time 
+mobile 
+deployment still remain important research areas for future 
+development. 
+ 
+III. COMPARATIVE ANALYSIS 
+ 
+From the literature survey, it is observed that Legal 
+Document 
+Summarization 
+systems 
+have 
+evolved 
+significantly from traditional Natural Language Processing 
+(NLP) techniques to advanced Artificial Intelligence (AI) 
+and Transformer-based architectures. Earlier systems 
+mainly relied on extractive summarization methods such 
+as keyword extraction, sentence ranking, TF-IDF, and 
+rule-based approaches for identifying important legal 
+information. Although these systems provided basic 
+document summarization capabilities, they suffered from 
+poor contextual understanding, limited semantic analysis, 
+and inability to generate human-like summaries. These 
+approaches also faced difficulties in handling complex 
+legal terminologies and multilingual legal documents 
+efficiently. 
+ 
+Later research introduced advanced Machine Learning 
+(ML) and Deep Learning techniques such as Long Short-
+Term 
+Memory 
+(LSTM), 
+Bidirectional 
+Encoder 
+Representations from Transformers (BERT), Legal-
+BERT, 
+and 
+semantic 
+NLP 
+models 
+to 
+improve 
+summarization 
+accuracy 
+and 
+legal 
+document 
+understanding. 
+AI-Powered 
+Legal 
+Documentation 
+Assistant systems improved automated legal drafting and 
+legal assistance using NLP and semantic analysis. 
+Similarly, Legal-BERT-based systems enhanced legal 
+chatbot accuracy and legal recommendation capabilities 
+for Indian legal sections such as IPC and CrPC. These 
+approaches significantly improved contextual understanding, 
+legal entity extraction, and semantic similarity analysis 
+compared to traditional methods.Recent studies further 
+enhanced legal document summarization performance using 
+Transformer-based architectures, 
+Retrieval-Augmented Generation (RAG), OCR integration, 
+and multilingual NLP frameworks. 
+ 
+Systems such as Automated Legal Information Retrieval and 
+Summarization utilized BART Transformer models for better 
+legal summarization and information extraction. RAG-based 
+frameworks improved context-aware legal question answering 
+and reduced hallucination risks through vector databases and 
+semantic retrieval mechanisms. Multilingual systems using 
+IndicBERT and machine translation models enhanced 
+accessibility for Indian regional languages, including 
+Kannada, making legal information more understandable for 
+common users in Karnataka. 
+ 
+Advanced legal AI systems now focus on improving real-time 
+legal assistance, multilingual summarization, automated legal 
+clause simplification, and offline accessibility for practical 
+deployment. OCR technologies further support the extraction 
+of text from scanned legal documents and handwritten 
+records, enabling complete digitization of legal workflows. 
+Compared to earlier extractive summarization systems, 
+modern Transformer and Generative AI models provide better 
+contextual understanding, improved readability, and more 
+accurate legal summaries. 
+ 
+Despite these advancements, several challenges still remain in 
+modern legal document summarization systems. Many deep 
+learning and Transformer-based models require large legal 
+datasets and high computational resources, making mobile 
+deployment and low-resource implementation difficult. Legal 
+language complexity, translation ambiguity, and maintaining 
+legal correctness continue to affect summarization quality. 
+ 
+In addition, most systems are designed for specific legal 
+domains and lack universal multilingual support across 
+different regional legal frameworks. Therefore, future research 
+should focus on lightweight AI models, multilingual legal 
+datasets, improved legal accuracy, secure cloud-based 
+deployment, and user-friendly applications to achieve 
+efficient, 
+accessible, 
+and 
+scalable 
+legal 
+document 
+summarization systems for the Karnataka region. 
+ 
+IV. RESEARCH GAP 
+ 
+Despite continuous advancements in the field of bidirectional 
+sign language translation systems, several critical research 
+gaps remain unresolved. Existing literature indicates that most 
+developed systems are limited to specific sign languages such 
+as American Sign Language (ASL) or Indian Sign Language 
+(ISL), thereby restricting their applicability in universal or 
+cross-linguistic communication environments. 
+5 
+Legal Document Summarizer for Karnataka Region 
+ 
+ 
+There is currently no fully standardized framework 
+capable 
+of 
+supporting 
+multilingual 
+sign 
+language 
+translation across diverse regions. 
+ 
+Furthermore, a majority of existing systems are designed 
+under controlled experimental conditions, including fixed 
+camera 
+angles, 
+uniform 
+lighting, 
+and 
+uncluttered 
+backgrounds. Such constraints significantly reduce their 
+effectiveness in real-world environments where variations 
+in illumination, background complexity, hand orientation, 
+occlusion, and motion blur are common. 
+ 
+These 
+environmental 
+inconsistencies 
+continue 
+to 
+negatively impact recognition accuracy and system 
+robustness. 
+ 
+Another notable gap is the reliance on large-scale datasets 
+and computationally intensive deep learning architectures 
+such as Convolutional Neural Networks (CNNs), 
+Recurrent Neural Networks (RNNs), Long Short-Term 
+Memory (LSTM) networks, and Transformer-based 
+models. While these approaches provide improved 
+accuracy, they require high processing power and memory 
+resources, making them unsuitable for deployment on 
+mobile devices and embedded systems intended for low-
+cost applications. 
+ 
+Additionally, most current systems primarily focus on 
+isolated gesture or word-level recognition rather than 
+continuous sentence-level translation. This limitation 
+restricts 
+the 
+development 
+of 
+natural 
+and 
+fluent 
+communication between hearing-impaired and non-sign 
+language users. Moreover, essential features such as real-
+time offline translation, emotion and facial expression 
+recognition, contextual understanding of gestures, and 
+efficient text-to-sign animation remain underdeveloped or 
+partially implemented. 
+ 
+In addition, the absence of standardized datasets and 
+evaluation metrics creates challenges in benchmarking and 
+comparing different models effectively. This further slows 
+down progress in developing universally accepted 
+solutions. 
+ 
+Therefore, there is a strong need for future research to 
+focus on the development of lightweight, real-time, 
+multilingual, and robust sign language translation systems 
+capable of operating in unconstrained environments. 
+Emphasis should also be placed on improving sentence-
+level translation accuracy, optimizing computational 
+efficiency, and enhancing accessibility for practical, 
+everyday communication use cases. 
+ 
+V. CONCLUSION 
+ 
+The literature review on sign language translation systems 
+demonstrates significant progress in the application of 
+Artificial 
+Intelligence 
+(AI), 
+Machine 
+Learning 
+(ML), 
+Computer Vision, Convolutional Neural Networks (CNN), 
+Long Short-Term Memory (LSTM) networks, MediaPipe, and 
+Transformer-based architectures for gesture recognition and 
+communication assistance. Earlier systems primarily focused 
+on basic gesture detection using limited datasets and achieved 
+comparatively 
+lower 
+accuracy. 
+In 
+contrast, 
+recent 
+advancements 
+have 
+significantly 
+improved 
+real-time 
+performance, 
+contextual 
+interpretation, 
+and 
+translation 
+accuracy through the integration of deep learning techniques. 
+ 
+However, despite these technological developments, several 
+limitations persist in existing systems. 
+ 
+ 
+These include sensitivity to environmental conditions such as 
+lighting variations, high computational complexity, limited 
+availability of large and diverse datasets, lack of multilingual 
+support, and challenges in deployment within real-world 
+environments. Furthermore, most current systems are 
+designed for unidirectional communication, thereby restricting 
+their 
+effectiveness 
+in 
+facilitating 
+complete 
+two-way 
+interaction between hearing-impaired and non-sign language 
+users. 
+ 
+To address these limitations, the proposed Bidirectional 
+Universal Sign Language Translator Application is designed 
+to 
+provide 
+an 
+efficient, 
+real-time, 
+and 
+user-friendly 
+communication platform for individuals with hearing and 
+speech 
+impairments. 
+This 
+system 
+aims 
+to 
+enhance 
+accessibility 
+and 
+inclusivity 
+by 
+enabling 
+seamless 
+bidirectional translation between sign language and text or 
+speech. 
+ 
+Future improvements may focus on expanding dataset 
+diversity, optimizing models for mobile and embedded device 
+deployment, and integrating advanced AI techniques to 
+improve translation accuracy, contextual understanding, and 
+real-time performance. Such developments are expected to 
+contribute significantly toward the creation of more inclusive 
+and universally accessible communication systems. 
+ 
+ 
+REFERENCES 
+ 
+[1] M. Bhatgare, P. Sonawane, and A. Tote, “AI-Based Legal 
+Document Simplification, Risk-Awareness System for India,” 
+2024. 
+Dataset: Indian legal documents, contracts, OCR-based 
+scanned PDFs. 
+Methodology: Generative AI, Retrieval-Augmented 
+Generation (RAG), OCR, clause classification, multi-agent 
+AI. 
+[2] P. V. Imogen, J. Sreedhi, and V. Nivedha, “AI-Powered 
+Legal Documentation Assistant,” 2024. 
+Dataset: Legal templates, contracts, banking and trademark 
+documents. 
+6 
+Legal Document Summarizer for Karnataka Region 
+ 
+ 
+Methodology: AI chatbot, Natural Language Processing 
+(NLP), document automation, semantic analysis. 
+[3] A. Bopche, V. Naktode, and K. Telami, “AI-Based 
+Legal Assistance and Document Simplification System 
+(Section Wise),” 2025. 
+Dataset: IPC, CrPC sections, FIR formats, legal FAQs. 
+Methodology: Legal-BERT, NLP chatbot, TF-IDF, 
+semantic matching. 
+[4] K. Venkataramanan, S. Bhupatiraju, D. Li, and C. 
+Chen, “Automated Legal Information Retrieval and 
+Summarization,” 2023. 
+Dataset: US Supreme Court judgments. 
+Methodology: BART model, NLP summarization, 
+information extraction, ROUGE evaluation. 
+ 
+[5] M. J. Bommarito II, D. M. Katz, and E. D. Detterman, 
+“LexNLP: Natural Language Processing and Information 
+Extraction for Legal Texts,” 2021. 
+Dataset: Legal and regulatory documents. 
+Methodology: LexNLP package, Named Entity 
+Recognition (NER), machine learning, information 
+extraction. 
+ 
+[6] D. P. Sesharatnam, N. Manohar, B. Raghu Ram, V. 
+Krishna Teja, and Y. Venkat, “Legal Document Analysis 
+and Question Answering using RAG Framework,” 2026. 
+Dataset: Case laws, statutes, legal contracts. 
+Methodology: Retrieval-Augmented Generation (RAG), 
+vector database, embeddings, question answering. 
+[7] S. B. Vinay, “Natural Language Processing for Legal 
+Documentation in Indian Languages,” 2024. 
+Dataset: Indian multilingual legal texts. 
+Methodology: NLP, IndicBERT, machine translation, 
+legal summarization. 
+[8] R. C. Kore, P. Ray, P. Lade, and A. Nerurkar, “Legal 
+Document Summarization Using NLP and ML 
+Techniques,” 2022. 
+Dataset: Australian Federal Court legal cases (~4000 
+cases). 
+Methodology: NLP, TextRank, PageRank, word 
+embeddings, cosine similarity. 
+ 
+7 
+Legal Document Summarizer for Karnataka Region

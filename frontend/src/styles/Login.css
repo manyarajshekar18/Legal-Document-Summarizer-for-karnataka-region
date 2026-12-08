@@ -1,0 +1,1184 @@
+/* =========================================================
+   AUTHENTICATION UI
+   Legal Document Simplifier
+   Login + Register
+   ========================================================= */
+
+/* =========================================================
+   PAGE
+   ========================================================= */
+
+.auth-page,
+.register-page {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  background: #f7f8fa;
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   LEFT BRAND PANEL
+   Used by Login + Register
+   ========================================================= */
+
+.auth-left,
+.register-left {
+  width: 40%;
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 50px 55px;
+
+  position: relative;
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      circle at 78% 15%,
+      rgba(247, 201, 72, 0.12),
+      transparent 28%
+    ),
+    linear-gradient(
+      145deg,
+      #841013 0%,
+      #760e11 48%,
+      #5d0b0e 100%
+    );
+
+  color: #ffffff;
+}
+
+
+/* =========================================================
+   LEFT DECORATION
+   ========================================================= */
+
+.auth-left::before,
+.register-left::before {
+  content: "";
+
+  position: absolute;
+
+  width: 430px;
+  height: 430px;
+
+  border-radius: 50%;
+
+  top: -220px;
+  left: -210px;
+
+  background: rgba(255, 255, 255, 0.035);
+
+  pointer-events: none;
+}
+
+
+.auth-left::after,
+.register-left::after {
+  content: "⚖";
+
+  position: absolute;
+
+  right: -80px;
+  bottom: -135px;
+
+  font-size: 430px;
+  line-height: 1;
+
+  color: rgba(255, 255, 255, 0.035);
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   BRAND CONTENT
+   ========================================================= */
+
+.auth-brand,
+.register-brand {
+  width: 100%;
+  max-width: 470px;
+
+  position: relative;
+  z-index: 2;
+
+  text-align: center;
+}
+
+
+/* =========================================================
+   LOGO
+   ========================================================= */
+
+.auth-logo,
+.register-logo {
+  width: 125px;
+  height: 125px;
+
+  margin: 0 auto 28px;
+
+  border-radius: 50%;
+
+  background: #ffffff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 60px;
+
+  box-shadow:
+    0 14px 35px rgba(0, 0, 0, 0.20);
+}
+
+
+/* =========================================================
+   BRAND TITLE
+   ========================================================= */
+
+.auth-brand h1,
+.register-brand h1 {
+  margin: 0;
+
+  color: #ffffff;
+
+  font-family: "Playfair Display", serif;
+
+  font-size: 40px;
+  line-height: 1.15;
+
+  font-weight: 700;
+
+  letter-spacing: -0.5px;
+}
+
+
+/* =========================================================
+   BRAND SUBTITLE
+   ========================================================= */
+
+.auth-brand h3,
+.register-brand h3 {
+  margin: 24px 0 0;
+
+  color: #f7c948;
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 20px;
+
+  line-height: 1.4;
+
+  font-weight: 600;
+}
+
+
+/* =========================================================
+   GOLD DIVIDER
+   ========================================================= */
+
+.auth-divider,
+.register-divider {
+  width: 70px;
+  height: 3px;
+
+  margin: 26px auto;
+
+  border-radius: 10px;
+
+  background: #f7c948;
+}
+
+
+/* =========================================================
+   BRAND DESCRIPTION
+   ========================================================= */
+
+.auth-brand > p,
+.register-brand > p {
+  max-width: 410px;
+
+  margin: 0 auto;
+
+  color: rgba(255, 255, 255, 0.90);
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 20px;
+
+  line-height: 1.8;
+}
+
+
+/* =========================================================
+   FEATURES
+   ========================================================= */
+
+.auth-features,
+.register-features {
+  width: 100%;
+  max-width: 340px;
+
+  margin: 38px auto 0;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 17px;
+
+  text-align: left;
+}
+
+
+.auth-feature,
+.register-feature {
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+
+  color: #ffffff;
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 18px;
+
+  font-weight: 500;
+}
+
+
+/* =========================================================
+   FEATURE ICON
+   ========================================================= */
+
+.auth-feature-icon,
+.register-feature-icon {
+  width: 42px;
+  height: 42px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 10px;
+
+  background: rgba(255, 255, 255, 0.11);
+
+  border: 1px solid rgba(255, 255, 255, 0.10);
+
+  font-size: 19px;
+}
+
+
+/* =========================================================
+   RIGHT PANEL
+   ========================================================= */
+
+.auth-right,
+.register-right {
+  width: 60%;
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 45px 55px;
+
+  position: relative;
+
+  background: #f7f8fa;
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   DECORATIVE DOTS
+   ========================================================= */
+
+.auth-right::before,
+.register-right::before {
+  content: "";
+
+  position: absolute;
+
+  width: 190px;
+  height: 190px;
+
+  top: 0;
+  right: 0;
+
+  opacity: 0.45;
+
+  background-image:
+    radial-gradient(
+      #d9dde4 1.4px,
+      transparent 1.4px
+    );
+
+  background-size: 18px 18px;
+
+  pointer-events: none;
+}
+
+
+.auth-right::after,
+.register-right::after {
+  content: "";
+
+  position: absolute;
+
+  width: 150px;
+  height: 150px;
+
+  left: 0;
+  bottom: 0;
+
+  opacity: 0.25;
+
+  background-image:
+    radial-gradient(
+      #d9dde4 1.4px,
+      transparent 1.4px
+    );
+
+  background-size: 18px 18px;
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   COMMON CARD
+   ========================================================= */
+
+.auth-card,
+.register-card {
+  width: 100%;
+
+  position: relative;
+  z-index: 2;
+
+  background: #ffffff;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 20px;
+
+  box-shadow:
+    0 12px 35px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =========================================================
+   LOGIN CARD
+   ========================================================= */
+
+.auth-card {
+  max-width: 620px;
+
+  padding: 48px 55px;
+}
+
+
+/* =========================================================
+   REGISTER CARD
+   ========================================================= */
+
+.register-card {
+  max-width: 680px;
+
+  padding: 48px 58px;
+}
+
+
+/* =========================================================
+   CARD HEADING
+   ========================================================= */
+
+.auth-card h2,
+.register-card h2 {
+  margin: 0;
+
+  text-align: center;
+
+  color: #111827;
+
+  font-family: "Playfair Display", serif;
+
+  font-size: 36px;
+
+  line-height: 1.25;
+
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   CARD SUBTITLE
+   ========================================================= */
+
+.auth-subtitle,
+.register-subtitle {
+  margin: 10px 0 32px;
+
+  text-align: center;
+
+  color: #6b7280;
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 19px;
+
+  line-height: 1.6;
+}
+
+
+/* =========================================================
+   ERROR MESSAGE
+   ========================================================= */
+
+.auth-error,
+.register-error {
+  margin-bottom: 22px;
+
+  padding: 13px 16px;
+
+  border-radius: 10px;
+
+  background: #fef2f2;
+
+  border: 1px solid #fecaca;
+
+  color: #b91c1c;
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 20px;
+
+  line-height: 1.5;
+}
+
+
+/* =========================================================
+   FORM GROUP
+   ========================================================= */
+
+.auth-form-group,
+.register-form-group {
+  width: 100%;
+
+  margin-bottom: 22px;
+}
+
+
+/* =========================================================
+   LABEL
+   ========================================================= */
+
+.auth-form-group label,
+.register-form-group label {
+  display: block;
+
+  margin-bottom: 8px;
+
+  color: #111827;
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 20px;
+
+  line-height: 1.4;
+
+  font-weight: 600;
+}
+
+
+/* =========================================================
+   REGISTER INPUT
+   ========================================================= */
+
+.register-form-group input {
+  display: block;
+
+  width: 100%;
+  height: 56px;
+
+  padding: 0 17px;
+
+  box-sizing: border-box;
+
+  border: 1px solid #d9dee7;
+
+  border-radius: 10px;
+
+  background: #ffffff;
+
+  color: #111827;
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 19px;
+
+  outline: none;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+
+.register-form-group input::placeholder {
+  color: #9ca3af;
+}
+
+
+.register-form-group input:hover {
+  border-color: #c7ccd5;
+}
+
+
+.register-form-group input:focus {
+  border-color: #841013;
+
+  box-shadow:
+    0 0 0 3px rgba(132, 16, 19, 0.08);
+}
+
+
+/* =========================================================
+   LOGIN INPUT WRAPPER
+   ========================================================= */
+
+.auth-input-wrapper {
+  width: 100%;
+
+  position: relative;
+}
+
+
+.auth-input-wrapper input {
+  display: block;
+
+  width: 100%;
+  height: 56px;
+
+  padding: 0 50px;
+
+  box-sizing: border-box;
+
+  border: 1px solid #d9dee7;
+
+  border-radius: 10px;
+
+  background: #ffffff;
+
+  color: #111827;
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 19px;
+
+  outline: none;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+
+.auth-input-wrapper input::placeholder {
+  color: #9ca3af;
+}
+
+
+.auth-input-wrapper input:hover {
+  border-color: #c7ccd5;
+}
+
+
+.auth-input-wrapper input:focus {
+  border-color: #841013;
+
+  box-shadow:
+    0 0 0 3px rgba(132, 16, 19, 0.08);
+}
+
+
+/* =========================================================
+   INPUT ICON
+   ========================================================= */
+
+.auth-input-icon {
+  position: absolute;
+
+  left: 17px;
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  color: #841013;
+
+  font-size: 18px;
+
+  z-index: 2;
+}
+
+
+/* =========================================================
+   PASSWORD TOGGLE
+   ========================================================= */
+
+.password-toggle {
+  position: absolute;
+
+  right: 14px;
+  top: 50%;
+
+  width: 32px;
+  height: 32px;
+
+  padding: 0;
+
+  transform: translateY(-50%);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+
+  background: transparent;
+
+  color: #6b7280;
+
+  font-size: 17px;
+
+  cursor: pointer;
+}
+
+
+.password-toggle:hover {
+  color: #841013;
+}
+
+
+/* =========================================================
+   LOGIN OPTIONS
+   ========================================================= */
+
+.auth-options {
+  width: 100%;
+
+  margin: 3px 0 24px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+.remember-me {
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+
+  color:black;
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 20px;
+
+  cursor: pointer;
+}
+
+
+.remember-me input {
+  width: 16px;
+  height: 16px;
+
+  margin: 0;
+
+  accent-color: #841013;
+
+  cursor: pointer;
+}
+
+
+.forgot-password {
+  padding: 0;
+
+  border: none;
+
+  background: transparent;
+
+  color: #841013;
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 20px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+
+.forgot-password:hover {
+  text-decoration: underline;
+}
+
+
+/* =========================================================
+   PRIMARY BUTTON
+   ========================================================= */
+
+.auth-button,
+.register-button {
+  width: 100%;
+  height: 56px;
+
+  margin-top: 4px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #841013 0%,
+      #a7191d 100%
+    );
+
+  color: #ffffff;
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 9px;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 8px 20px rgba(132, 16, 19, 0.18);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+
+.auth-button:hover,
+.register-button:hover {
+  background:
+    linear-gradient(
+      135deg,
+      #6d0d10 0%,
+      #841013 100%
+    );
+
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 10px 24px rgba(132, 16, 19, 0.24);
+}
+
+
+.auth-button:active,
+.register-button:active {
+  transform: translateY(0);
+}
+
+
+/* =========================================================
+   OR DIVIDER
+   ========================================================= */
+
+.auth-or {
+    display: none !important;
+  width: 100%;
+
+  margin: 27px 0;
+
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+}
+
+
+.auth-or span {
+  flex: 1;
+
+  height: 1px;
+
+  background: #e5e7eb;
+}
+
+
+.auth-or p {
+  margin: 0;
+
+  color: #6b7280;
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 13px;
+
+  font-weight: 500;
+}
+
+
+/* =========================================================
+   GOOGLE BUTTON
+   ========================================================= */
+
+.google-button {
+    display: none  !important;
+  width: 100%;
+  height: 54px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 11px;
+
+  border: 1px solid #d9dee7;
+
+  border-radius: 10px;
+
+  background: #ffffff;
+
+  color: #111827;
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 15px;
+
+  font-weight: 500;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+
+
+.google-button:hover {
+  background: #f9fafb;
+
+  border-color: #c7ccd5;
+}
+
+
+.google-icon {
+  font-family: Arial, sans-serif;
+
+  font-size: 19px;
+
+  font-weight: 700;
+
+  color: #4285f4;
+}
+
+
+/* =========================================================
+   BOTTOM ACCOUNT LINK
+   ========================================================= */
+
+.auth-register,
+.register-login {
+  margin: 24px 0 0;
+
+  text-align: center;
+
+  color:black;
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 20px;
+
+  line-height: 1.5;
+}
+
+
+.auth-register a,
+.register-login a {
+  color: #841013;
+
+  font-weight: 600;
+
+  text-decoration: none;
+
+  transition: color 0.2s ease;
+}
+
+
+.auth-register a:hover,
+.register-login a:hover {
+  color: #6d0d10;
+
+  text-decoration: underline;
+}
+
+
+/* =========================================================
+   REGISTER SPECIFIC SPACING
+   ========================================================= */
+
+.register-card .register-form-group:last-of-type {
+  margin-bottom: 24px;
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+  .auth-left,
+  .register-left {
+    width: 38%;
+
+    padding: 40px 30px;
+  }
+
+  .auth-right,
+  .register-right {
+    width: 62%;
+
+    padding: 40px 35px;
+  }
+
+  .auth-brand h1,
+  .register-brand h1 {
+    font-size: 34px;
+  }
+
+  .auth-card {
+    padding: 42px 45px;
+  }
+
+  .register-card {
+    padding: 42px 48px;
+  }
+}
+
+
+/* =========================================================
+   MOBILE / SMALL TABLET
+   ========================================================= */
+
+@media (max-width: 850px) {
+
+  .auth-page,
+  .register-page {
+    flex-direction: column;
+
+    overflow: visible;
+  }
+
+  .auth-left,
+  .register-left {
+    width: 100%;
+
+    min-height: auto;
+
+    padding: 45px 25px;
+  }
+
+  .auth-right,
+  .register-right {
+    width: 100%;
+
+    min-height: auto;
+
+    padding: 40px 20px;
+  }
+
+  .auth-left::after,
+  .register-left::after {
+    font-size: 280px;
+
+    right: -50px;
+    bottom: -90px;
+  }
+
+  .auth-features,
+  .register-features {
+    max-width: 380px;
+  }
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 550px) {
+
+  .auth-left,
+  .register-left {
+    padding: 35px 20px;
+  }
+
+  .auth-logo,
+  .register-logo {
+    width: 95px;
+    height: 95px;
+
+    margin-bottom: 22px;
+
+    font-size: 45px;
+  }
+
+  .auth-brand h1,
+  .register-brand h1 {
+    font-size: 30px;
+  }
+
+  .auth-brand h3,
+  .register-brand h3 {
+    font-size: 17px;
+  }
+
+  .auth-brand > p,
+  .register-brand > p {
+    font-size: 20px;
+  }
+
+  .auth-features,
+  .register-features {
+    margin-top: 28px;
+  }
+
+  .auth-card,
+  .register-card {
+    padding: 32px 22px;
+
+    border-radius: 15px;
+  }
+
+  .auth-card h2,
+  .register-card h2 {
+    font-size: 30px;
+  }
+
+  .auth-options {
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 14px;
+  }
+
+  .auth-input-wrapper input,
+  .register-form-group input {
+    height: 54px;
+  }
+
+  .auth-button,
+  .register-button {
+    height: 54px;
+  }
+}
+.upload-cta h2 {
+  color: #ffffff !important;
+}
+
+.upload-cta button {
+  color: #ffffff !important;
+}
+
+/* =========================================
+   LEGAL SCALES ANIMATION
+   ========================================= */
+
+.auth-logo {
+  animation: legalScalesFloat 4s ease-in-out infinite;
+  transform-origin: center center;
+}
+
+
+/* Gentle floating + tiny tilt */
+@keyframes legalScalesFloat {
+
+  0% {
+    transform: translateY(0) rotate(0deg);
+  }
+
+  25% {
+    transform: translateY(-6px) rotate(-2deg);
+  }
+
+  50% {
+    transform: translateY(0) rotate(0deg);
+  }
+
+  75% {
+    transform: translateY(-6px) rotate(2deg);
+  }
+
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+
+}
+/* =========================================
+   SOFT GOLD GLOW
+   ========================================= */
+
+.auth-logo {
+  box-shadow:
+    0 0 0 rgba(255, 193, 7, 0),
+    0 8px 20px rgba(0, 0, 0, 0.08);
+  
+  animation:
+    legalScalesFloat 4s ease-in-out infinite,
+    legalScalesGlow 4s ease-in-out infinite;
+}
+
+
+@keyframes legalScalesGlow {
+
+  0% {
+    box-shadow:
+      0 0 0 rgba(255, 193, 7, 0),
+      0 8px 20px rgba(0, 0, 0, 0.08);
+  }
+
+  50% {
+    box-shadow:
+      0 0 22px rgba(255, 193, 7, 0.30),
+      0 10px 25px rgba(0, 0, 0, 0.10);
+  }
+
+  100% {
+    box-shadow:
+      0 0 0 rgba(255, 193, 7, 0),
+      0 8px 20px rgba(0, 0, 0, 0.08);
+  }
+
+}

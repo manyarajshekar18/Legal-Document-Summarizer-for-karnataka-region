@@ -1,0 +1,574 @@
+/* =========================================================
+   GOOGLE FONT
+========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap');
+
+
+/* =========================================================
+   ROOT VARIABLES
+========================================================= */
+
+:root {
+
+  /* ===========================
+     Colors
+  =========================== */
+
+  --primary: #841013;
+  --primary-dark: #6d0d10;
+  --secondary: #b22222;
+
+  --background: #f7f8fa;
+  --card: #ffffff;
+  --border: #e5e7eb;
+
+  --text: #4b5563;
+  --heading: #111827;
+
+  --success: #16a34a;
+  --warning: #f59e0b;
+  --danger: #dc2626;
+
+  /* ===========================
+     Typography
+  =========================== */
+
+  --font-family: "Montserrat", sans-serif;
+
+  /* ===========================
+     Shadows
+  =========================== */
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.05);
+
+  --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.08);
+
+  --shadow-lg: 0 12px 35px rgba(0, 0, 0, 0.12);
+
+  /* ===========================
+     Border Radius
+  =========================== */
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+
+  /* ===========================
+     Layout
+  =========================== */
+
+  --sidebar-width: 270px;
+  --header-height: 90px;
+}
+
+
+/* =========================================================
+   GLOBAL RESET
+========================================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   HTML / BODY / ROOT
+========================================================= */
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+body {
+  background: var(--background);
+
+  color: var(--text);
+
+  font-family: var(--font-family);
+
+  font-size: 15px;
+
+  font-weight: 400;
+
+  line-height: 1.6;
+
+  text-rendering: optimizeLegibility;
+
+  -webkit-font-smoothing: antialiased;
+
+  -moz-osx-font-smoothing: grayscale;
+
+  overflow-x: hidden;
+}
+
+
+/* =========================================================
+   ROOT CONTAINER
+========================================================= */
+
+#root {
+  display: flex;
+  flex-direction: column;
+
+  min-height: 100vh;
+}
+
+
+/* =========================================================
+   GLOBAL TYPOGRAPHY
+========================================================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-family);
+
+  color: var(--heading);
+
+  font-weight: 700;
+
+  line-height: 1.25;
+
+  margin-top: 0;
+
+  margin-bottom: 0.6rem;
+}
+
+
+h1 {
+  font-size: 42px;
+  font-weight: 800;
+}
+
+
+h2 {
+  font-size: 34px;
+  font-weight: 700;
+}
+
+
+h3 {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+
+h4 {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+
+h5 {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+
+h6 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+
+/* =========================================================
+   PARAGRAPHS
+========================================================= */
+
+p {
+  margin-top: 0;
+
+  margin-bottom: 1rem;
+
+  font-family: var(--font-family);
+
+  font-weight: 400;
+}
+
+
+/* =========================================================
+   LINKS
+========================================================= */
+
+a {
+  font-family: var(--font-family);
+
+  text-decoration: none;
+
+  color: inherit;
+
+  transition:
+    color 0.2s ease,
+    opacity 0.2s ease;
+}
+
+
+a:hover {
+  color: var(--primary);
+}
+
+
+/* =========================================================
+   BUTTONS
+========================================================= */
+
+button,
+.btn {
+  font-family: var(--font-family) !important;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  border: none;
+
+  outline: none;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+    background: linear-gradient(180deg, #8b0f14 0%, #7d0d12 50%, #8b0f14 100%);
+}
+
+
+button:focus,
+.btn:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+
+/* =========================================================
+   FORM ELEMENTS
+========================================================= */
+
+input,
+textarea,
+select,
+option,
+label {
+  font-family: var(--font-family) !important;
+}
+
+
+input,
+textarea,
+select {
+  font-size: 14px;
+
+  outline: none;
+}
+
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+}
+
+
+/* =========================================================
+   FORM CONTROL
+========================================================= */
+
+.form-control,
+.form-select {
+  font-family: var(--font-family) !important;
+
+  font-size: 14px;
+
+  color: var(--heading);
+
+  border-color: var(--border);
+}
+
+
+.form-control::placeholder {
+  font-family: var(--font-family);
+
+  color: #9ca3af;
+}
+
+
+/* =========================================================
+   SMALL TEXT
+========================================================= */
+
+small {
+  font-family: var(--font-family);
+}
+
+
+/* =========================================================
+   LISTS
+========================================================= */
+
+ul,
+ol {
+  font-family: var(--font-family);
+}
+
+
+/* =========================================================
+   IMAGES
+========================================================= */
+
+img {
+  max-width: 100%;
+
+  height: auto;
+
+  display: block;
+}
+
+
+/* =========================================================
+   TABLES
+========================================================= */
+
+table,
+th,
+td {
+  font-family: var(--font-family);
+}
+
+
+/* =========================================================
+   CARDS
+========================================================= */
+
+.card {
+  font-family: var(--font-family);
+}
+
+
+.card-title,
+.card-header,
+.card-body,
+.card-footer {
+  font-family: var(--font-family);
+}
+
+
+/* =========================================================
+   BADGES
+========================================================= */
+
+.badge {
+  font-family: var(--font-family) !important;
+
+  font-weight: 600;
+}
+
+
+/* =========================================================
+   SIDEBAR
+========================================================= */
+
+.sidebar,
+.sidebar *,
+.sidebar-link,
+.menu-text {
+  font-family: var(--font-family);
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+header,
+.header,
+.header-left,
+.header-right,
+.header-tag,
+.notification-btn,
+.user-profile {
+  font-family: var(--font-family);
+}
+
+
+/* =========================================================
+   NAVIGATION
+========================================================= */
+
+nav,
+nav *,
+.nav-link {
+  font-family: var(--font-family);
+}
+
+
+/* =========================================================
+   ALERTS
+========================================================= */
+
+.alert {
+  font-family: var(--font-family);
+}
+
+
+/* =========================================================
+   SPINNER / LOADING
+========================================================= */
+
+.spinner-border {
+  vertical-align: middle;
+}
+
+
+/* =========================================================
+   SCROLLBAR
+========================================================= */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+
+::-webkit-scrollbar-track {
+  background: #ececec;
+}
+
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary);
+
+  border-radius: 20px;
+}
+
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-dark);
+}
+
+
+/* =========================================================
+   TEXT SELECTION
+========================================================= */
+
+::selection {
+  background: var(--primary);
+
+  color: #ffffff;
+}
+
+
+/* =========================================================
+   UTILITY
+========================================================= */
+
+.text-primary {
+  color: var(--primary) !important;
+}
+
+
+.bg-primary {
+  background-color: var(--primary) !important;
+}
+
+
+/* =========================================================
+   RESPONSIVE TYPOGRAPHY
+========================================================= */
+
+@media (max-width: 1200px) {
+
+  h1 {
+    font-size: 38px;
+  }
+
+  h2 {
+    font-size: 30px;
+  }
+
+  h3 {
+    font-size: 25px;
+  }
+}
+
+
+@media (max-width: 992px) {
+
+  body {
+    font-size: 14px;
+  }
+
+  h1 {
+    font-size: 34px;
+  }
+
+  h2 {
+    font-size: 28px;
+  }
+
+  h3 {
+    font-size: 23px;
+  }
+
+  h4 {
+    font-size: 20px;
+  }
+}
+
+
+@media (max-width: 768px) {
+
+  h1 {
+    font-size: 30px;
+  }
+
+  h2 {
+    font-size: 25px;
+  }
+
+  h3 {
+    font-size: 21px;
+  }
+
+  h4 {
+    font-size: 19px;
+  }
+}
+
+
+@media (max-width: 576px) {
+
+  body {
+    font-size: 14px;
+  }
+
+  h1 {
+    font-size: 27px;
+  }
+
+  h2 {
+    font-size: 23px;
+  }
+
+  h3 {
+    font-size: 20px;
+  }
+
+  h4 {
+    font-size: 18px;
+  }
+}

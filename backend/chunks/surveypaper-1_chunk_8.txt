@@ -1,0 +1,96 @@
+results, and limitations of existing research works.
+Paper Referred
+Metho
+dology
+Key Findings
+Limitations
+AI-Based Legal
+Document
+Simplification,
+Generative AI,
+RAG, OCR,
+Clause
+Classification,
+Multi-agent AI
+Simplified
+legal clauses,
+real-time
+legal
+clarification,
+risk clause
+detection
+Hallucination
+risk,
+dependency on
+OCR accuracy,
+Indian legal
+adaptation still
+evolving
+AI-Powered Legal
+Documentation
+Assistant
+AI Chatbot,
+NLP, Document
+Automation,
+Semantic
+Analysis
+Automated
+Legal
+drafting,
+legal assistance,
+faster processing
+Limited legal
+domain
+coverage,
+requires expert
+validation
+AI-Based Legal
+Assistance and
+Document
+Simplification
+System (Section
+Wise)
+Legal-BERT,
+NLP Chatbot,
+TF-IDF,
+Semantic
+Matching
+Achieved 88%
+chatbot accuracy,
+IPC/CrPC
+recomm
+endation system,
+legal
+simplification
+Focused mainly
+on Indian
+criminal law,
+limited
+multilingual
+support
+Automated Legal
+Information
+Retrieval and
+Summarization
+BART Model,
+NLP ROUGE
+Evaluation
+Improved
+legal
+summarization,
+automated legal
+entity extraction
+Works mainly
+for US legal
+systems, large
+model
+dependency
+LexNLP: Natural
+Language
+Processing and
+Information
+Extraction for
+Legal Texts
+LexNLP
+Package, NER,
+Information

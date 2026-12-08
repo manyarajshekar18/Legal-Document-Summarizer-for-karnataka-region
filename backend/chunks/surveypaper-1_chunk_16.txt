@@ -1,0 +1,41 @@
+legal terminologies and multilingual legal documents
+efficiently.
+Later research introduced advanced Machine Learning
+(ML) and Deep Learning techniques such as Long Short-
+Term
+Memory
+(LSTM),
+Bidirectional
+Encoder
+Representations from Transformers (BERT), Legal-
+BERT,
+and
+semantic
+NLP
+models
+to
+improve
+summarization
+accuracy
+and
+legal
+document
+understanding.
+AI-Powered
+Legal
+Documentation
+Assistant systems improved automated legal drafting and
+legal assistance using NLP and semantic analysis.
+Similarly, Legal-BERT-based systems enhanced legal
+chatbot accuracy and legal recommendation capabilities
+for Indian legal sections such as IPC and CrPC. These
+approaches significantly improved contextual understanding,
+legal entity extraction, and semantic similarity analysis
+compared to traditional methods.Recent studies further
+enhanced legal document summarization performance using
+Transformer-based architectures,
+Retrieval-Augmented Generation (RAG), OCR integration,
+and multilingual NLP frameworks.
+Systems such as Automated Legal Information Retrieval and
+Summarization utilized BART Transformer models for better
+legal summarization and information extraction. RAG-based

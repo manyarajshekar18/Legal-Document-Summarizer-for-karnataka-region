@@ -1,0 +1,19 @@
+SKILLS
+BGS Sciene PU College
+Nrupathunga University
+sandeepmgowda63@gmail.com
++91 8296302003
+https://www.linkedin.com/in/sandeep- gowda3008
+Drupal Web Developer : Digilabs LLP - Digital Marketing Agency | Aug - 2024 - Present | Bangalore
+• Dedicated Drupal Developer with 2 years of hands-on experience in developing, customizing, and maintaining Drupal
+9/10 websites for scalable and high-performance digital platforms.
+• Strong expertise in Drupal site building, including custom content types, Views, Blocks, Paragraphs, Menus,
+Taxonomy, Media handling, and reusable content structures.
+• Experienced in custom Drupal theming and responsive frontend development using Bootstrap, HTML, CSS, Twig, and
+mobile-first design practices.
+• Hands-on experience in Drupal configuration management, module setup, environment handling, and deployment
+support across staging and production environments.
+• Experience integrating Drupal Webforms with Zoho CRM, Zoho Flow, Webhooks, Zapier, and other third-party
+services for workflow automation and lead management.
+• Familiar with REST API integration and frontend-backend communication within Drupal-based applications and
+external systems.

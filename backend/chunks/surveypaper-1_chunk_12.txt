@@ -1,0 +1,35 @@
+and improved legal understanding for common users.
+However, the system mainly focused on Indian criminal
+law and lacked proper multilingual support for regional
+languages such as Kannada.
+4.Automated Legal Information Retrieval and Summarization
+(2023)
+This study developed a legal information retrieval and
+summarization system using the BART Transformer model
+and NLP summarization techniques. The system was trained
+on US Supreme Court judgments and utilized information
+extraction and ROUGE evaluation metrics to measure
+summarization quality. The proposed model improved
+automated legal summarization and legal entity extraction
+performance.
+However, the system was mainly suitable for US legal
+systems and required large computational resources due to
+dependency on complex Transformer models.
+5.LexNLP: Natural Language Processing and Information
+Extraction for Legal Texts (2021)
+LexNLP introduced an open-source legal NLP toolkit for
+processing legal and regulatory documents. The framework
+used
+Named
+Entity
+Recognition
+(NER),
+information
+extraction, and machine learning techniques to extract
+structured
+legal
+data
+from
+documents.
+The
+system

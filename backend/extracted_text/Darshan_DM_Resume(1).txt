@@ -1,0 +1,59 @@
+DARSHAN D M 
+Bangalore, Karnataka | 7975246348 | darshandm798@gmail.com | LinkedIn 
+ 
+PROFESSIONAL SUMMARY 
+Motivated Python Developer with strong foundations in Python, SQL, React, Machine Learning, and Data Analysis. MCA 
+graduate with strong communication skills, a customer-focused mindset, and a quick learner's approach to new tools and 
+technologies. 
+TECHNICAL SKILLS 
+Programming Languages: Python, SQL 
+Libraries/Frameworks: Pandas, NumPy, Scikit-Learn, Matplotlib, Seaborn, Flask 
+Frontend Technologies: React, HTML5, CSS3, JavaScript 
+Database Technologies: SQL 
+Tools & Platforms: GitHub, VS Code, Jupyter Notebook 
+Core Concepts: OOP, DBMS, Data Analysis, Machine Learning, Data Visualization 
+ADDITIONAL SKILLS 
+Professional Communication, Written Communication, Verbal Communication, Customer Interaction, Email 
+Communication, Documentation, MS Excel, Microsoft Office, Google Workspace, Attention to Detail, Problem Solving, Time 
+Management, Team Collaboration, Organizational Skills, Data Entry, Reporting, Customer-Focused Approach, Quick 
+Learner, Adaptability, Multitasking, Analytical Thinking, Basic Understanding of CRM Concepts 
+EDUCATION 
+Master of Computer Applications (MCA) 
+2024 – 2026 
+Rajarajeswari College of Engineering, Bangalore — CGPA: 8.8 
+Bachelor of Computer Applications (BCA) 
+2021 – 2024 
+Nrupathunga University, Bangalore — CGPA: 8.77 
+PROJECTS 
+Air Quality & Health Monitoring System 
+● 
+Developed a full-stack web application to monitor and analyze air quality and respiratory health data. 
+● 
+Conducted exploratory data analysis (EDA) to study Air Quality Index (AQI) trends and their relationship with respiratory 
+health outcomes. 
+● 
+Implemented secure user registration and login using Flask authentication. 
+● 
+Imported and stored air quality data from CSV files using SQLAlchemy and SQLite. 
+● 
+Built responsive web pages using HTML, CSS, Bootstrap, and JavaScript to display air quality information and health 
+insights. 
+Urban Home Analytics – A Data Driven Analysis and Forecasting System 
+● 
+Applied feature engineering techniques to improve predictive model performance. 
+● 
+Visualized urban housing trends based on pricing and location-based clustering. 
+INTERNSHIP EXPERIENCE 
+Generative AI Intern, Pylabsedu Technology 
+Feb 2026 – June 2026 
+● 
+Learned the fundamentals of Large Language Model (LLM) architecture and Generative AI workflows. 
+● 
+Gained foundational understanding of Retrieval-Augmented Generation (RAG) concepts and implementation basics. 
+● 
+Explored Natural Language Processing (NLP) techniques including text preprocessing and tokenization. 
+CERTIFICATIONS 
+● 
+NPTEL – Introduction to Internet of Things 
+● 
+NPTEL – Research Methodology

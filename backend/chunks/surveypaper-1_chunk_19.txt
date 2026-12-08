@@ -1,0 +1,36 @@
+translation across diverse regions.
+Furthermore, a majority of existing systems are designed
+under controlled experimental conditions, including fixed
+camera
+angles,
+uniform
+lighting,
+and
+uncluttered
+backgrounds. Such constraints significantly reduce their
+effectiveness in real-world environments where variations
+in illumination, background complexity, hand orientation,
+occlusion, and motion blur are common.
+These
+environmental
+inconsistencies
+continue
+to
+negatively impact recognition accuracy and system
+robustness.
+Another notable gap is the reliance on large-scale datasets
+and computationally intensive deep learning architectures
+such as Convolutional Neural Networks (CNNs),
+Recurrent Neural Networks (RNNs), Long Short-Term
+Memory (LSTM) networks, and Transformer-based
+models. While these approaches provide improved
+accuracy, they require high processing power and memory
+resources, making them unsuitable for deployment on
+mobile devices and embedded systems intended for low-
+cost applications.
+Additionally, most current systems primarily focus on
+isolated gesture or word-level recognition rather than
+continuous sentence-level translation. This limitation
+restricts
+the
+development

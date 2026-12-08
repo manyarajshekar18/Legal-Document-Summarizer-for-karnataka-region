@@ -1,0 +1,23 @@
+Processing (NLP), and Machine Learning (ML) have enabled the
+development of Legal Document Summarizer applications that
+can automatically generate concise and meaningful summaries
+of legal texts in regional languages like Kannada and English.
+This review paper presents a study of various research works
+related to AI-based legal document summarization systems
+designed for regional and multilingual environments. Different
+techniques such as Extractive Summarization, Abstractive
+Summarization,
+Transformer-based
+models,
+Bidirectional
+Encoder Representations from Transformers (BERT), Long
+Short-Term Memory (LSTM), and TextRank algorithms are
+analyzed and compared. Earlier systems mainly focused on
+simple keyword extraction and sentence ranking methods,
+whereas recent approaches use deep learning and attention-
+based architectures to generate context-aware summaries with
+higher accuracy and readability. The paper also discusses the
+integration of Optical Character Recognition (OCR) for
+digitizing scanned legal documents, speech-to-text support for
+accessibility, and multilingual translation features for Kannada-
+speaking users in Karnataka. Existing systems still face

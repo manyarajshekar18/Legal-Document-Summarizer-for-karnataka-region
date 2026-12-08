@@ -1,0 +1,8 @@
+Gained foundational understanding of Retrieval-Augmented Generation (RAG) concepts and implementation basics.
+●
+Explored Natural Language Processing (NLP) techniques including text preprocessing and tokenization.
+CERTIFICATIONS
+●
+NPTEL – Introduction to Internet of Things
+●
+NPTEL – Research Methodology

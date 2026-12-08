@@ -1,0 +1,47 @@
+Sandeep M R
+ 
+Pre-University (PCMB)
+ 
+Bachelor of computer applications (BCA)
+CMS: Drupal 7/8/9/10 (site building, theming, custom modules, migrations, Webform), WordPress, Playoad
+CMS
+Frontend: HTML5, CSS3, JavaScript, jQuery, Tailwind CSS, Bootstrap, Next.js, React.js 
+Backend & APIs: PHP (basic), Node.js, REST API development & integration
+Database: MariaDB/MySQL, MongoDB, SQL Lite 
+Integrations & Automation: Zoho CRM/Books/Deluge integration, Zapier with Webform, Webhooks
+Tools & Processes: Git, Jira, Agile/Scrum
+1. Business Setup - https://www.businesssetup.com
+2. Commitbiz - https://www.commitbiz.com 
+3. GC Rentals - https://www.gc-rentals.com
+4. GC Pro - https://www.gc-pro.com
+4. Incorpzone - https://www.incorpzone.com/
+Web Developer with 2 years of experience in designing and developing scalable, responsive, and high-performance
+web applications. Proficient in Drupal, MERN Stack, Bootstrap, HTML, CSS, and JavaScript, with expertise in
+building custom websites, CMS solutions, and performance optimization. Experienced in developing secure, user-
+centric web solutions and collaborating within Agile/Scrum teams to deliver high-quality projects.
+PROJECTS
+EXPERIENCE
+EDUCATION
+OBJECTIVE
+SKILLS
+BGS Sciene PU College 
+Nrupathunga University
+sandeepmgowda63@gmail.com
++91 8296302003
+https://www.linkedin.com/in/sandeep- gowda3008
+Drupal Web Developer : Digilabs LLP - Digital Marketing Agency | Aug - 2024 - Present | Bangalore
+• Dedicated Drupal Developer with 2 years of hands-on experience in developing, customizing, and maintaining Drupal
+9/10 websites for scalable and high-performance digital platforms.
+• Strong expertise in Drupal site building, including custom content types, Views, Blocks, Paragraphs, Menus,
+Taxonomy, Media handling, and reusable content structures.
+• Experienced in custom Drupal theming and responsive frontend development using Bootstrap, HTML, CSS, Twig, and
+mobile-first design practices.
+• Hands-on experience in Drupal configuration management, module setup, environment handling, and deployment
+support across staging and production environments.
+• Experience integrating Drupal Webforms with Zoho CRM, Zoho Flow, Webhooks, Zapier, and other third-party
+services for workflow automation and lead management.
+• Familiar with REST API integration and frontend-backend communication within Drupal-based applications and
+external systems.
+• Agile and Scrum Methodologies: Actively participated in daily stand-up meetings and managed workflows using Jira
+to support iterative development
+• Proficiency in Front-End Technologies: Demonstrated strong expertise in HTML, CSS, jQuery, and JavaScript.

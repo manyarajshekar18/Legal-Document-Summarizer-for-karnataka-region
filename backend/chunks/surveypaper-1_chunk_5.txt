@@ -1,0 +1,33 @@
+applications can help lawyers, students, government officers,
+and the general public quickly understand legal content
+without reading entire documents manually.
+Earlier legal summarization systems mainly used traditional
+text-processing and extractive summarization methods such as
+keyword extraction, sentence scoring, and rule-based
+techniques. These approaches selected important sentences
+from the original document but often failed to maintain
+contextual
+meaning
+and
+readability.
+With
+recent
+advancements in Deep Learning and NLP, modern systems
+now use advanced models such as Long Short-Term Memory
+Mrs . Ragini Krishna
+HOD, Department Of Information
+Science and Engineering
+Sri Krishna Institute of Technology,
+Banglore,India
+raginikrishnaise@skit.orgin
+2
+Legal Document Summarizer for Karnataka Region
+(LSTM), Bidirectional Encoder Representations from
+Transformers (BERT), Transformer architectures, and
+TextRank algorithms to generate more accurate and
+context-aware summaries. Transformer-based models can
+better
+understand semantic relationships within legal texts and
+produce meaningful summaries while preserving legal
+intent.
+In addition, technologies such as Optical Character

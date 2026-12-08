@@ -1,0 +1,9 @@
+# LawEase security exclusions
+backend/.env
+backend/chroma_db/
+.env
+.env.*
+node_modules/
+venv/
+.venv/
+__pycache__/

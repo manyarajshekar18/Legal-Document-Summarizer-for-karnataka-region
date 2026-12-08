@@ -1,0 +1,40 @@
+limitations such as lack of domain-specific datasets, difficulty in
+understanding
+complex
+legal
+language,
+computational
+complexity, and challenges in maintaining legal accuracy during
+summarization. However, modern AI models significantly
+improve processing speed, document understanding, and user
+accessibility across mobile and web platforms.
+This review highlights how AI-powered legal document
+summarizer
+applications
+can
+support
+lawyers,
+students,
+government officials, and common citizens by simplifying legal
+information and improving access to justice in the Karnataka
+region. The proposed systems contribute toward smart
+governance, digital legal assistance, and inclusive e-governance
+solutions.
+Keywords:
+Artificial
+Intelligence,
+Legal
+Document
+Summarization,
+Natural
+Language
+Processing,
+BERT,
+Transformer Models, OCR, Kannada Language Processing,
+Machine Learning, E-Governance, Deep Learning.
+Keywords —Falldetection, elderly safetysystem,accelerometer
+sensor, ADXL345, ESP32, Telegram Bot API, emergency alert
+system, IoT device, false detection prevention, assistive technology.
+I.
+INTRODUCTION
+Legal documents are an important part of governance,

@@ -1,0 +1,57 @@
+Short-Term Memory (LSTM), Bidirectional Encoder
+Representations from Transformers (BERT), Transformer
+architectures,
+TextRank,
+and
+Optical
+Character
+Recognition (OCR) for accurate and context-aware
+summarization.
+Modern
+applications
+also
+support
+multilingual
+legal
+document
+processing,
+including
+Kannada and English, to improve accessibility in the
+Karnataka region. The following table summarizes the
+methodologies, datasets, results, and limitations of
+existing research works. Here are the papers reviewed by
+the team for the survey.
+Early
+systems
+mainly
+focused
+on
+extractive
+summarization
+methods
+using
+keyword
+extraction,
+frequency analysis, and rule-based techniques, whereas
+recent systems utilize advanced models such as Long
+Short-Term Memory (LSTM), Bidirectional Encoder
+Representations from Transformers (BERT), Transformer
+architectures,
+TextRank,
+and
+Optical
+Character
+Recognition (OCR) for accurate and context-aware
+summarization.
+Modern
+applications
+also
+support
+multilingual
+legal
+document
+processing,
+including
+Kannada and English, to improve accessibility in the
+Karnataka region.
+The following table summarizes the methodologies, datasets,

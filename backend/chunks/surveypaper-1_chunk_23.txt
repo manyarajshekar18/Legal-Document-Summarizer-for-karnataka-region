@@ -1,0 +1,29 @@
+documents.
+6
+Legal Document Summarizer for Karnataka Region
+Methodology: AI chatbot, Natural Language Processing
+(NLP), document automation, semantic analysis.
+[3] A. Bopche, V. Naktode, and K. Telami, “AI-Based
+Legal Assistance and Document Simplification System
+(Section Wise),” 2025.
+Dataset: IPC, CrPC sections, FIR formats, legal FAQs.
+Methodology: Legal-BERT, NLP chatbot, TF-IDF,
+semantic matching.
+[4] K. Venkataramanan, S. Bhupatiraju, D. Li, and C.
+Chen, “Automated Legal Information Retrieval and
+Summarization,” 2023.
+Dataset: US Supreme Court judgments.
+Methodology: BART model, NLP summarization,
+information extraction, ROUGE evaluation.
+[5] M. J. Bommarito II, D. M. Katz, and E. D. Detterman,
+“LexNLP: Natural Language Processing and Information
+Extraction for Legal Texts,” 2021.
+Dataset: Legal and regulatory documents.
+Methodology: LexNLP package, Named Entity
+Recognition (NER), machine learning, information
+extraction.
+[6] D. P. Sesharatnam, N. Manohar, B. Raghu Ram, V.
+Krishna Teja, and Y. Venkat, “Legal Document Analysis
+and Question Answering using RAG Framework,” 2026.
+Dataset: Case laws, statutes, legal contracts.
+Methodology: Retrieval-Augmented Generation (RAG),

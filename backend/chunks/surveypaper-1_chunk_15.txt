@@ -1,0 +1,36 @@
+and multilingual NLP frameworks for accurate and
+context-aware summarization.
+Modern AI systems improve legal accessibility, automate
+legal assistance, and support multilingual legal processing
+for regional users.
+However, challenges such as computational complexity,
+multilingual
+ambiguity,
+domain-specific
+dataset
+limitations,
+legal
+accuracy,
+and
+real-time
+mobile
+deployment still remain important research areas for future
+development.
+III. COMPARATIVE ANALYSIS
+From the literature survey, it is observed that Legal
+Document
+Summarization
+systems
+have
+evolved
+significantly from traditional Natural Language Processing
+(NLP) techniques to advanced Artificial Intelligence (AI)
+and Transformer-based architectures. Earlier systems
+mainly relied on extractive summarization methods such
+as keyword extraction, sentence ranking, TF-IDF, and
+rule-based approaches for identifying important legal
+information. Although these systems provided basic
+document summarization capabilities, they suffered from
+poor contextual understanding, limited semantic analysis,
+and inability to generate human-like summaries. These
+approaches also faced difficulties in handling complex

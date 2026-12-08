@@ -1,0 +1,38 @@
+Legal Document Summarizer For Karnataka Region
+Manya R
+Department of Information Science
+and Engineering
+Sri Krishna Institute of Technology
+Bangalore, India
+manyar.ise@skit.org.in
+Shobha G N
+Department of Information Science
+and Engineering
+Sri Krishna Institute of Technology
+Bangalore, India
+shobhagn.ise@skit.org.in
+Srujan C M
+Department of Information Science
+and Engineering
+Sri Krishna Institute of Technology
+Bangalore, India
+srujancm.ise@skit.org.in
+Sachin S
+Department of Information Science
+and Engineering
+Sri Krishna Institute of Technology
+Bangalore, India
+sachins.ise@skit.org.in
+Mrs.YuvaShri C
+Department of Information Science
+and Engineering
+Sri Krishna Institute of Technology
+Bangalore, India
+yuvashri.ise@skit.org.in
+Abstract: - Legal documents such as government acts, court
+judgments, land records, agreements, and policy notifications
+are often lengthy and difficult for common citizens to
+understand. In the Karnataka region, language diversity and the
+complexity of legal terminology create additional challenges in
+accessing legal information. To address this issue, recent
+advancements in Artificial Intelligence (AI), Natural Language

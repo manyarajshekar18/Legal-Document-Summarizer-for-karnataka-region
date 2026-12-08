@@ -1,0 +1,38 @@
+Transformer-based architectures.
+Earlier
+research
+mainly
+focused
+on
+extractive
+summarization techniques using keyword extraction, rule-
+based processing, and statistical methods. However, recent
+systems utilize deep learning models such as BERT,
+Legal-BERT,
+Transformer
+architectures,
+Retrieval-
+Augmented Generation (RAG), and OCR technologies to
+generate context-aware and accurate legal summaries.
+These advancements have significantly improved legal
+document
+understanding,
+multilingual
+support,
+information retrieval, and accessibility for users in the
+Karnataka region.
+1.AI-Based Legal Document Simplification, Risk-Awareness
+System for India (2024)
+This research proposed an AI-powered legal document
+simplification system designed for Indian legal documents
+and contracts. The system used Generative AI, Retrieval-
+Augmented
+Generation
+(RAG),
+Optical
+Character
+Recognition (OCR), and clause classification techniques to
+simplify complex legal clauses and identify risky contract
+sections. The proposed model helped users understand legal
+content more easily and provided real-time legal clarification.
+However, the system faced challenges such as hallucination

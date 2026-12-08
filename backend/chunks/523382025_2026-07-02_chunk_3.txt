@@ -1,0 +1,12 @@
+<https://www.sra.org.uk/news/news/press/2025-press-releases/garfield-ai-authorised/>. As per SRA News
+Bulletin, Garfield Law was approved after checking its compliance on various parameters. The bulletin indicated:-
+“Before authorising Garfield Law, we engaged with the owners to consider the firm's processes and
+assure ourselves that our rules can be met by an AI service. For instance, we have sought reassurance
+that there are appropriate processes in place to quality-check work, keep client information
+confidential, and safeguard against conflicts of interests.
+We have also checked the firm is managing the risk of 'AI hallucinations.' The system will not be able
+to propose relevant case law, which is a high-risk area for large language model machine learning.
+Garfield is not autonomous and will only take a step where the client has approved it, and furthermore
+there are supervision and monitoring processes in place. This includes greater oversight of claims in
+the initial launch phase, so that issues or risks can be identified.
+Under our rules, named regulated solicitors will still ultimately be accountable for the firm delivering

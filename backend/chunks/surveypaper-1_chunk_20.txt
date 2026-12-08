@@ -1,0 +1,32 @@
+of
+natural
+and
+fluent
+communication between hearing-impaired and non-sign
+language users. Moreover, essential features such as real-
+time offline translation, emotion and facial expression
+recognition, contextual understanding of gestures, and
+efficient text-to-sign animation remain underdeveloped or
+partially implemented.
+In addition, the absence of standardized datasets and
+evaluation metrics creates challenges in benchmarking and
+comparing different models effectively. This further slows
+down progress in developing universally accepted
+solutions.
+Therefore, there is a strong need for future research to
+focus on the development of lightweight, real-time,
+multilingual, and robust sign language translation systems
+capable of operating in unconstrained environments.
+Emphasis should also be placed on improving sentence-
+level translation accuracy, optimizing computational
+efficiency, and enhancing accessibility for practical,
+everyday communication use cases.
+V. CONCLUSION
+The literature review on sign language translation systems
+demonstrates significant progress in the application of
+Artificial
+Intelligence
+(AI),
+Machine
+Learning
+(ML),

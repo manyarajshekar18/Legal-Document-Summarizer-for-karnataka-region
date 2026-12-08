@@ -1,0 +1,118 @@
+WEBSITE DEVELOPMENT QUOTATION 
+Client: NJ Group 
+Project: NJ Group Website Development 
+Website Type: Dynamic Business Website 
+Quotation: Website Design, Development, Hosting 
+ 
+1. Project Overview 
+We propose to design and develop a modern, responsive and dynamic website for NJ Group, 
+based on the provided website sitemap and required services. 
+The website will provide dedicated sections for Medical Tourism, Mobile Application 
+Development, Web Application Development, International Recruitment, Blog and 
+Contact/Enquiry services. 
+ 
+2. Website Scope 
+Home Page 
+● Professional responsive homepage 
+● NJ Group logo and top navigation 
+● Home, About, Services, Blog and Contact sections 
+● WhatsApp Call/Chat button 
+● Responsive design for desktop, tablet and mobile 
+About Us 
+● Company information 
+● Vision and Mission 
+● Why NJ Group for Medical Tourism 
+● About Doctors in India 
+● Frequently Asked Questions 
+Medical Tourism 
+● Medical Tourism overview
+● Treatments and medical specialities 
+● Treatment/service listings 
+● Doctors listing with brief profiles 
+● Doctor consultation button 
+● WhatsApp button for individual doctors 
+● Doctor appointment functionality 
+● Book Treatment option 
+Mobile Application Development 
+● Service overview 
+● Technology and application development information 
+● Services provided 
+● Submit Request enquiry form 
+Web Application Development 
+● Service overview 
+● Technology and application development information 
+● Services provided 
+● Submit Request enquiry form 
+Recruitment 
+● International Recruitment information 
+● Job listings with details 
+● Submit Resume form 
+Blog 
+● Blog listing page 
+● Individual blog detail pages 
+● Dynamic blog content management 
+Contact Us 
+● Mauritius office address 
+● Mauritius contact number and email 
+● Enquiry form 
+● India office address
+● WhatsApp Call/Chat functionality 
+ 
+3. Dynamic Website Features 
+● CMS/Admin Panel 
+● Dynamic content management 
+● Dynamic doctor/service/job/blog listings 
+● Enquiry and submission forms 
+● Responsive website design 
+● SEO-friendly website structure 
+● Basic SEO setup 
+● SSL configuration 
+● Website security configuration 
+● Website backup 
+● WhatsApp integration 
+● Website deployment 
+● Basic admin training 
+ 
+4. Hosting 
+The quotation includes: 
+● Website hosting 
+● SSL configuration 
+● Website deployment 
+● Backup configuration 
+● Technical assistance 
+ 
+ 
+5. Project Cost
+Particular 
+Amount 
+Mauritian Rupee 
+UI/UX Design 
+10,000 
+5869.19 
+Website Development 
+(Dynamic) 
+40,000 
+19476.77 
+Hosting & Deployment 
+2,000 
+973.84 
+Total 
+52,000 
+35319.80 
+ 
+ 
+ 
+ 
+ 
+Technology Stack 
+CMS: Drupal 
+Frontend: Bootstrap 5, HTML5, CSS3, JavaScript 
+Database: MySQL / MariaDB 
+Hosting: Hostinger 
+Security: SSL + Drupal Security Configuration 
+Why Drupal + Bootstrap 5? 
+Drupal will be used as the CMS because the website requires dynamic management of doctors, 
+treatments, jobs, blogs and enquiry forms. 
+Bootstrap 5 will be used for the frontend because it provides a responsive, mobile-first structure 
+that works smoothly across desktop, tablet and mobile devices. Additional caching, image 
+optimization and frontend optimization will be applied to improve loading performance.

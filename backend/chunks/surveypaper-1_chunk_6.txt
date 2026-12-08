@@ -1,0 +1,36 @@
+Recognition (OCR) are integrated to extract text from
+scanned legal files and handwritten records. Multilingual
+NLP models also enable translation and summarization of
+legal documents in Kannada and English, improving
+accessibility for Karnataka citizens. Cloud computing and
+mobile application support further allow users to access
+summarized legal information anytime and anywhere.
+. Moreover, ensuring privacy, security, and authenticity of
+legal documents remains a critical concern. This review
+paper presents a comparative analysis of various AI-based
+legal
+document
+summarization
+techniques
+and
+applications, focusing on their methodologies, advantages,
+limitations, and future research opportunities for the
+Karnataka region.
+II. LITERATURE REVIEW
+Various researchers have proposed different techniques
+for Legal Document Summarization using Artificial
+Intelligence (AI), Natural Language Processing (NLP),
+Machine Learning (ML), and Deep Learning approaches.
+Early
+systems
+mainly
+focused
+on
+extractive
+summarization
+methods
+using
+keyword
+extraction,
+frequency analysis, and rule-based techniques, whereas
+recent systems utilize advanced models such as Long

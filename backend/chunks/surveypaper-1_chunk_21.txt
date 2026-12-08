@@ -1,0 +1,39 @@
+Computer Vision, Convolutional Neural Networks (CNN),
+Long Short-Term Memory (LSTM) networks, MediaPipe, and
+Transformer-based architectures for gesture recognition and
+communication assistance. Earlier systems primarily focused
+on basic gesture detection using limited datasets and achieved
+comparatively
+lower
+accuracy.
+In
+contrast,
+recent
+advancements
+have
+significantly
+improved
+real-time
+performance,
+contextual
+interpretation,
+and
+translation
+accuracy through the integration of deep learning techniques.
+However, despite these technological developments, several
+limitations persist in existing systems.
+These include sensitivity to environmental conditions such as
+lighting variations, high computational complexity, limited
+availability of large and diverse datasets, lack of multilingual
+support, and challenges in deployment within real-world
+environments. Furthermore, most current systems are
+designed for unidirectional communication, thereby restricting
+their
+effectiveness
+in
+facilitating
+complete
+two-way
+interaction between hearing-impaired and non-sign language
+users.
+To address these limitations, the proposed Bidirectional

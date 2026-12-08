@@ -1,0 +1,16 @@
+Legal Document Summarizer (RAG-Based AI)
+Day 1 Detailed Development Notes
+Project Goal
+The objective of this project is to build an AI-powered Legal Document Assistant capable of reading
+legal PDFs, understanding their content, answering user questions, generating summaries,
+identifying important clauses, performing risk analysis, and supporting Kannada users. We are
+implementing this using Retrieval-Augmented Generation (RAG), where the AI first searches the
+uploaded document for relevant information before generating an answer.
+1. Project Structure
+We first created a clean project structure because large AI projects become difficult to maintain if all
+files are kept together. The backend folder contains the API and AI logic, frontend will contain the
+React application, uploads stores uploaded PDFs, extracted_text stores cleaned text, chunks
+stores smaller pieces of text, dataset will contain training/reference data if required, docs will store
+documentation, and services contains reusable Python modules.
+2. FastAPI Backend
+FastAPI was selected because it is one of the fastest Python web frameworks and automatically

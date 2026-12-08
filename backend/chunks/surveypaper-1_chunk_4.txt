@@ -1,0 +1,30 @@
+business, and judicial systems. Documents such as court
+judgments,
+land
+records,
+government
+policies,
+legal
+agreements, and contracts contain critical information that
+affects citizens, lawyers, businesses, and government officials.
+However, these documents are often lengthy, complex, and
+written using technical legal terminology that is difficult for
+common people to understand. In the Karnataka region, the
+challenge becomes more significant due to multilingual usage,
+especially Kannada and English, which creates accessibility
+issues for citizens with limited legal knowledge. As a result,
+understanding legal procedures and extracting important
+information from documents becomes time-consuming and
+difficult.
+To address these challenges, researchers and developers have
+introduced
+AI-based
+Legal
+Document
+Summarizer
+applications using Artificial Intelligence (AI), Natural
+Language Processing (NLP), and Machine Learning (ML)
+techniques. These systems are designed to automatically
+analyze legal documents and generate concise summaries that
+highlight important information such as case details,
+judgments, clauses, deadlines, and legal obligations. Such

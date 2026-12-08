@@ -1,0 +1,22 @@
+significantly improved legal text analysis and automated legal
+data processing. However, the toolkit mainly supported
+English legal documents and required technical expertise for
+implementation and deployment.
+6.Legal Document Analysis and Question Answering using
+RAG Framework (2026)
+This research proposed a Retrieval-Augmented Generation
+(RAG) framework for legal document analysis and question
+answering. The system combined vector databases, NLP
+embeddings, and semantic retrieval methods to generate
+context-aware legal answers from case laws, statutes, and
+contracts. The proposed model reduced hallucinations and
+improved retrieval accuracy in legal applications. However,
+the system required high computational power and large legal
+datasets for maintaining effective performance.
+7.Natural Language Processing for Legal Documentation in
+Indian Languages (2024)
+This study focused on multilingual legal document processing
+using NLP, IndicBERT, machine translation, and legal
+summarization techniques. The system was trained on Indian
+multilingual legal texts and aimed to improve legal
+accessibility for regional language users. The proposed

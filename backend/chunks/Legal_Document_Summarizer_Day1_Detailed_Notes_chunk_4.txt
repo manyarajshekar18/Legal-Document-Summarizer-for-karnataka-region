@@ -1,0 +1,12 @@
+Embedding Generation → Store Embeddings in ChromaDB → (Tomorrow) Semantic Search →
+Gemini AI → Summary / Clause Detection / Risk Analysis / Chatbot / Kannada Translation.
+Why RAG?
+If we directly send an entire legal document to an LLM, it becomes slow, expensive and may
+exceed token limits. RAG solves this by searching the vector database first, retrieving only the most
+relevant chunks, and sending those chunks to Gemini AI. This improves speed, reduces cost and
+significantly increases answer accuracy.
+Progress After Day 1
+Completed: • Backend setup • FastAPI API • PDF upload • Text extraction • Cleaning • Save
+extracted text • Chunking • Save chunks • Embeddings • ChromaDB vector storage Next: •
+Semantic search • Gemini integration • AI summarization • Clause detection • Risk analysis •
+Chatbot • Kannada translation • React frontend

@@ -1,0 +1,66 @@
+MANYA R
+Software Engineering — AI & Data — Web Development
+Email: manyashreya18@gmail.com
+|
+Mobile: 6362223638
+GitHub: github.com/manyarajshekar18
+|
+LinkedIn: linkedin.com/in/manyarajshekar18
+PROFILE SUMMARY
+Data-driven Engineering student with hands-on experience in Python, SQL, Power BI, Machine Learning, and Full Stack
+Development. Skilled in data analytics, dashboard creation, NLP, and scalable web applications, with practical experience
+across cybersecurity, IoT, and collaborative event platforms. Passionate about leveraging AI, data, and modern web
+technologies to solve real-world challenges.
+EDUCATION
+Sri Krishna Institute of Technology
+2023 – 2027
+Bachelor of Engineering
+Carmel Pre University
+2021 – 2023
+PCMC
+PROJECTS
+Event Collaboration Platform
+May 2026 – Aug 2026
+Technologies: Next.js, Tailwind CSS, APIs, Git
+• Handled frontend implementation and contributed to feature planning and project delivery.
+• Implemented a full-stack platform for creating, discovering, registering for, and participating in events.
+• Improved responsive layouts and event registration workflows for a consistent cross-device experience.
+Advanced Phishing URL Detection
+Feb 2026 – Apr 2026
+Technologies: Python, CNN, LSTM, Machine Learning
+• Led project execution and contributed to model development, technical decisions, and milestone completion.
+• Implemented a phishing URL detection system using CNN and LSTM models for URL pattern classification.
+• Applied URL pattern analysis to improve automated identification of suspicious and phishing links.
+Elderly Fall Detection System
+Sep 2025 – Nov 2025
+Technologies: IoT, Sensors, Embedded Systems
+• Contributed to module integration, task execution, and implementation of the monitoring system.
+• Implemented a wearable fall detection system using accelerometer and gyroscope sensors for real-time monitoring.
+• Applied motion-sensing data to identify abnormal movement patterns associated with potential falls.
+TECHNICAL SKILLS
+Programming Languages: Python, C, SQL, JavaScript — scripting, programming fundamentals, data handling, and
+application development.
+Databases: MySQL, MongoDB — SQL queries, data storage, retrieval, and database management.
+Visualization: Power BI, Tableau, Excel — dashboards, data visualization, reporting, and analytical insights.
+Full Stack Development: MERN Stack — frontend, backend, REST APIs, responsive applications, and database
+integration.
+Machine Learning: Machine Learning Fundamentals — preprocessing, classification, pattern recognition, and model
+training.
+Data Analytics: Data Analytics — data cleaning, exploratory analysis, pattern identification, and meaningful insights.
+ACHIEVEMENTS
+• Ethical Hacking & Cybersecurity Workshop — NICC: Participated in a cybersecurity workshop covering
+ethical hacking concepts, cyber threats, and security practices.
+• Volunteer — Build for Bengaluru Hackathon: Supported event coordination and participant engagement during
+the hackathon.
+• Communication and Teamwork: Recognized for strong communication, teamwork, and collaborative problem-
+solving abilities.
+CERTIFICATIONS
+• Python for Data Science — Saylor Academy
+• Introduction to MongoDB
+• Introduction to Generative AI — Coursera
+• Cloud Computing — Udemy
+• SAP Advanced Course — Code Unnati
+LANGUAGES
+English
+Kannada
+Hindi

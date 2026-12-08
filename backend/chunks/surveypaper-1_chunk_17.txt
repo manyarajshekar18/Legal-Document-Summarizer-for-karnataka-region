@@ -1,0 +1,21 @@
+frameworks improved context-aware legal question answering
+and reduced hallucination risks through vector databases and
+semantic retrieval mechanisms. Multilingual systems using
+IndicBERT and machine translation models enhanced
+accessibility for Indian regional languages, including
+Kannada, making legal information more understandable for
+common users in Karnataka.
+Advanced legal AI systems now focus on improving real-time
+legal assistance, multilingual summarization, automated legal
+clause simplification, and offline accessibility for practical
+deployment. OCR technologies further support the extraction
+of text from scanned legal documents and handwritten
+records, enabling complete digitization of legal workflows.
+Compared to earlier extractive summarization systems,
+modern Transformer and Generative AI models provide better
+contextual understanding, improved readability, and more
+accurate legal summaries.
+Despite these advancements, several challenges still remain in
+modern legal document summarization systems. Many deep
+learning and Transformer-based models require large legal
+datasets and high computational resources, making mobile

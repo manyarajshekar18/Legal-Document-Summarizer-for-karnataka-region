@@ -1,0 +1,90 @@
+.upload-page{
+  max-width:900px;
+  margin:0 auto;
+}
+
+.page-header{
+  margin-bottom:30px;
+}
+
+.page-header h2{
+  font-size:34px;
+  margin-bottom:10px;
+}
+
+.page-header p{
+  color:#666;
+  font-size:16px;
+  max-width:700px;
+}
+
+.upload-card{
+  background:#fff;
+  border-radius:20px;
+  box-shadow:var(--shadow-md);
+  padding:35px;
+  border:1px solid var(--border);
+}
+
+/* =========================================
+   ANALYZE DOCUMENT BUTTON
+   ========================================= */
+
+.analyze-document-btn {
+  color: #ffffff !important;
+
+  background: linear-gradient(
+    180deg,
+    #8b0f14 0%,
+    #7d0d12 50%,
+    #8b0f14 100%
+  ) !important;
+
+  border: none !important;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+
+/* Hover */
+.analyze-document-btn:hover {
+  color: #ffffff !important;
+
+  background: linear-gradient(
+    180deg,
+    #9c1217 0%,
+    #841013 50%,
+    #9c1217 100%
+  ) !important;
+}
+
+
+/* Disabled button */
+.analyze-document-btn:disabled {
+  color: #ffffff !important;
+
+  background: linear-gradient(
+    180deg,
+    #8b0f14 0%,
+    #7d0d12 50%,
+    #8b0f14 100%
+  ) !important;
+
+  opacity: 1 !important;
+}
+
+
+/* Focus */
+.analyze-document-btn:focus {
+  color: #ffffff !important;
+
+  background: linear-gradient(
+    180deg,
+    #8b0f14 0%,
+    #7d0d12 50%,
+    #8b0f14 100%
+  ) !important;
+
+  box-shadow: none !important;
+}

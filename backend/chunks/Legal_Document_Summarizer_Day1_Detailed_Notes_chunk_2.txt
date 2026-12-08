@@ -1,0 +1,19 @@
+provides API documentation through /docs. Every future feature (uploading, chatting,
+summarization, translation) will be implemented as an API endpoint.
+3. PDF Upload
+The upload endpoint accepts a PDF from the user and saves it in the uploads folder. Saving the
+original file ensures we always have a copy for reprocessing without asking the user to upload
+again.
+4. PDF Text Extraction
+PDF files cannot be understood directly by AI models. Using PyMuPDF we extracted text page by
+page and converted the document into machine-readable text. This is the first step of every NLP
+pipeline.
+5. Text Cleaning
+Raw PDF text usually contains unnecessary line breaks, multiple spaces and formatting issues. We
+cleaned the text so later AI models receive consistent input. Cleaner input generally improves
+summarization and retrieval.
+6. Save Extracted Text
+Instead of extracting text every time, we save it as a .txt file. This speeds up development, allows
+debugging, and lets us verify the extraction quality independently of the PDF.
+7. Chunking
+Large Language Models and embedding models work better with smaller sections of text. Therefore
